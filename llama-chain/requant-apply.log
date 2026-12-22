@@ -1,0 +1,98 @@
+apply start 16:17:41 alpha 1.75 layers 9 33 workers 6
+writer tensors: 78
+blk.9.ffn_down_exps.weight IQ3_S E=256 |a| 9.088 -> 6.816 ratio=0.7500 (36.4s)
+blk.9.ffn_down_shexp.weight Q8_0 |a| 0.5506 -> 0.4129 ratio=0.7500 (0.0s)
+blk.9.ssm_out.weight Q6_K |a| 1.496 -> 1.122 ratio=0.7500 (0.5s)
+blk.10.ffn_down_exps.weight IQ3_XXS E=256 |a| 8.812 -> 6.609 ratio=0.7500 (48.8s)
+blk.10.ffn_down_shexp.weight Q8_0 |a| 0.5301 -> 0.3975 ratio=0.7500 (0.1s)
+blk.10.ssm_out.weight Q5_K |a| 1.492 -> 1.119 ratio=0.7500 (0.9s)
+blk.11.attn_output.weight Q5_K |a| 1.705 -> 1.279 ratio=0.7500 (1.0s)
+apply start 16:20:04 alpha 1.75 layers 9 33 workers 6
+writer tensors: 78
+blk.11.ffn_down_exps.weight IQ3_S E=256 |a| 8.805 -> 6.604 ratio=0.7500 (34.7s)
+blk.11.ffn_down_shexp.weight Q8_0 |a| 0.4633 -> 0.3475 ratio=0.7500 (0.0s)
+blk.12.ffn_down_exps.weight IQ2_S E=256 |a| 8.808 -> 6.606 ratio=0.7500 (29.8s)
+blk.12.ffn_down_shexp.weight Q8_0 |a| 0.5214 -> 0.3911 ratio=0.7500 (0.1s)
+blk.12.ssm_out.weight Q6_K |a| 1.618 -> 1.214 ratio=0.7500 (0.6s)
+blk.13.ffn_down_exps.weight IQ3_S E=256 |a| 8.646 -> 6.485 ratio=0.7500 (33.3s)
+blk.13.ffn_down_shexp.weight Q8_0 |a| 0.5103 -> 0.3828 ratio=0.7500 (0.1s)
+blk.13.ssm_out.weight Q5_K |a| 1.484 -> 1.113 ratio=0.7500 (0.7s)
+apply start 16:22:26 alpha 1.75 layers 9 33 workers 6
+writer tensors: 78
+blk.14.ffn_down_exps.weight IQ3_S E=256 |a| 8.427 -> 6.32 ratio=0.7500 (39.3s)
+blk.14.ffn_down_shexp.weight Q8_0 |a| 0.5037 -> 0.3778 ratio=0.7500 (0.1s)
+blk.14.ssm_out.weight Q5_K |a| 1.512 -> 1.134 ratio=0.7500 (0.8s)
+blk.15.attn_output.weight Q6_K |a| 1.685 -> 1.264 ratio=0.7500 (0.6s)
+blk.15.ffn_down_exps.weight IQ3_S E=256 |a| 8.665 -> 6.499 ratio=0.7500 (38.1s)
+blk.15.ffn_down_shexp.weight Q8_0 |a| 0.5659 -> 0.4245 ratio=0.7500 (0.0s)
+apply start 16:26:18 alpha 1.75 layers 9 33 workers 6
+writer tensors: 78
+blk.16.ffn_down_exps.weight IQ3_S E=256 |a| 8.736 -> 6.552 ratio=0.7500 (37.3s)
+blk.16.ffn_down_shexp.weight Q8_0 |a| 0.5073 -> 0.3805 ratio=0.7500 (0.1s)
+blk.16.ssm_out.weight Q5_K |a| 1.542 -> 1.157 ratio=0.7500 (0.7s)
+blk.17.ffn_down_exps.weight IQ3_S E=256 |a| 9.463 -> 7.098 ratio=0.7500 (32.7s)
+blk.17.ffn_down_shexp.weight Q8_0 |a| 0.52 -> 0.39 ratio=0.7500 (0.0s)
+blk.17.ssm_out.weight Q5_K |a| 1.582 -> 1.186 ratio=0.7500 (0.7s)
+blk.18.ffn_down_exps.weight IQ3_S E=256 |a| 8.939 -> 6.704 ratio=0.7500 (32.6s)
+blk.18.ffn_down_shexp.weight Q8_0 |a| 0.5074 -> 0.3805 ratio=0.7500 (0.1s)
+blk.18.ssm_out.weight Q5_K |a| 1.526 -> 1.145 ratio=0.7500 (0.7s)
+blk.19.attn_output.weight Q6_K |a| 1.796 -> 1.347 ratio=0.7500 (0.5s)
+apply start 16:30:22 alpha 1.75 layers 9 33 workers 6
+writer tensors: 78
+blk.19.ffn_down_exps.weight IQ3_S E=256 |a| 8.652 -> 6.489 ratio=0.7500 (44.2s)
+blk.19.ffn_down_shexp.weight Q8_0 |a| 0.5398 -> 0.4049 ratio=0.7500 (0.0s)
+blk.20.ffn_down_exps.weight IQ3_S E=256 |a| 8.731 -> 6.548 ratio=0.7500 (37.2s)
+blk.20.ffn_down_shexp.weight Q8_0 |a| 0.5323 -> 0.3992 ratio=0.7500 (0.1s)
+blk.20.ssm_out.weight Q5_K |a| 1.562 -> 1.171 ratio=0.7500 (0.8s)
+apply start 16:34:08 alpha 1.75 layers 9 33 workers 6
+writer tensors: 78
+blk.21.ffn_down_exps.weight IQ3_S E=256 |a| 8.695 -> 6.521 ratio=0.7500 (39.7s)
+blk.21.ffn_down_shexp.weight Q8_0 |a| 0.4762 -> 0.3571 ratio=0.7500 (0.0s)
+blk.21.ssm_out.weight Q5_K |a| 1.556 -> 1.167 ratio=0.7500 (1.0s)
+blk.22.ffn_down_exps.weight IQ3_S E=256 |a| 9.348 -> 7.011 ratio=0.7500 (40.5s)
+blk.22.ffn_down_shexp.weight Q8_0 |a| 0.6063 -> 0.4547 ratio=0.7500 (0.1s)
+blk.22.ssm_out.weight Q5_K |a| 1.621 -> 1.216 ratio=0.7500 (0.8s)
+blk.23.attn_output.weight Q5_K |a| 1.909 -> 1.432 ratio=0.7500 (0.8s)
+apply start 16:37:59 alpha 1.75 layers 9 33 workers 6
+writer tensors: 78
+blk.23.ffn_down_exps.weight IQ3_S E=256 |a| 9.385 -> 7.038 ratio=0.7500 (32.6s)
+blk.23.ffn_down_shexp.weight Q8_0 |a| 0.526 -> 0.3945 ratio=0.7500 (0.1s)
+blk.24.ffn_down_exps.weight IQ3_S E=256 |a| 8.673 -> 6.505 ratio=0.7500 (32.6s)
+blk.24.ffn_down_shexp.weight Q8_0 |a| 0.5251 -> 0.3938 ratio=0.7500 (0.1s)
+blk.24.ssm_out.weight Q6_K |a| 1.481 -> 1.111 ratio=0.7500 (0.5s)
+blk.25.ffn_down_exps.weight IQ3_S E=256 |a| 8.843 -> 6.633 ratio=0.7500 (33.6s)
+blk.25.ffn_down_shexp.weight Q8_0 |a| 0.4754 -> 0.3565 ratio=0.7500 (0.0s)
+blk.25.ssm_out.weight Q6_K |a| 1.824 -> 1.368 ratio=0.7500 (0.5s)
+apply start 16:41:47 alpha 1.75 layers 9 33 workers 6
+writer tensors: 78
+blk.26.ffn_down_exps.weight IQ3_XXS E=256 |a| 9.552 -> 7.164 ratio=0.7500 (42.7s)
+blk.26.ffn_down_shexp.weight Q8_0 |a| 0.5556 -> 0.4167 ratio=0.7500 (0.1s)
+blk.26.ssm_out.weight Q5_K |a| 1.543 -> 1.157 ratio=0.7500 (0.7s)
+blk.27.attn_output.weight Q4_K |a| 1.798 -> 1.348 ratio=0.7500 (0.8s)
+blk.27.ffn_down_exps.weight IQ3_S E=256 |a| 8.821 -> 6.616 ratio=0.7500 (34.1s)
+blk.27.ffn_down_shexp.weight Q8_0 |a| 0.5409 -> 0.4057 ratio=0.7500 (0.1s)
+blk.28.ffn_down_exps.weight IQ2_S E=256 |a| 9.216 -> 6.912 ratio=0.7500 (25.5s)
+blk.28.ffn_down_shexp.weight Q8_0 |a| 0.48 -> 0.36 ratio=0.7500 (0.1s)
+blk.28.ssm_out.weight IQ4_XS |a| 1.467 -> 1.1 ratio=0.7500 (1.4s)
+apply start 16:45:26 alpha 1.75 layers 9 33 workers 6
+writer tensors: 78
+blk.29.ffn_down_exps.weight IQ3_S E=256 |a| 9.443 -> 7.082 ratio=0.7500 (37.3s)
+blk.29.ffn_down_shexp.weight Q8_0 |a| 0.5261 -> 0.3946 ratio=0.7500 (0.0s)
+blk.29.ssm_out.weight Q5_K |a| 1.927 -> 1.445 ratio=0.7500 (0.7s)
+blk.30.ffn_down_exps.weight IQ3_S E=256 |a| 9.159 -> 6.869 ratio=0.7500 (35.6s)
+blk.30.ffn_down_shexp.weight Q8_0 |a| 0.6429 -> 0.4822 ratio=0.7500 (0.1s)
+blk.30.ssm_out.weight IQ4_XS |a| 1.487 -> 1.116 ratio=0.7500 (1.7s)
+blk.31.attn_output.weight Q5_K |a| 1.839 -> 1.379 ratio=0.7500 (0.7s)
+apply start 16:49:04 alpha 1.75 layers 9 33 workers 6
+writer tensors: 78
+blk.31.ffn_down_exps.weight IQ3_S E=256 |a| 9.234 -> 6.925 ratio=0.7500 (37.0s)
+blk.31.ffn_down_shexp.weight Q8_0 |a| 0.523 -> 0.3923 ratio=0.7500 (0.1s)
+blk.32.ffn_down_exps.weight IQ3_S E=256 |a| 9.54 -> 7.155 ratio=0.7500 (35.7s)
+blk.32.ffn_down_shexp.weight Q8_0 |a| 0.5716 -> 0.4287 ratio=0.7500 (0.1s)
+blk.32.ssm_out.weight IQ4_XS |a| 1.504 -> 1.128 ratio=0.7500 (1.5s)
+apply start 16:52:43 alpha 1.75 layers 9 33 workers 6
+writer tensors: 78
+blk.33.ffn_down_exps.weight IQ3_S E=256 |a| 8.962 -> 6.722 ratio=0.7500 (38.6s)
+blk.33.ffn_down_shexp.weight Q8_0 |a| 0.5217 -> 0.3913 ratio=0.7500 (0.1s)
+blk.33.ssm_out.weight Q5_K |a| 2.275 -> 1.706 ratio=0.7500 (0.8s)
+apply done in 50.2s
