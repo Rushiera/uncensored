@@ -1,0 +1,6 @@
+# uncensored - line endings and diff attributes
+* text=auto eol=lf
+*.bat -text
+*.npz binary
+*.orig -text
+*.patched -text

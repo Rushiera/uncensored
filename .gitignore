@@ -1,6 +1,7 @@
-# uncensored — 兜底仓排除（2026-12-23 立）
-# 大件 / 可重得 / 运行数据 —— 不入历史
+# uncensored — repo excludes
+# runtime data / large rebuildable / local-only evidence
 Strata-data/
+raw/
 llama-chain/b13594/
 llama-chain/src/
 llama-chain/pylibs/
