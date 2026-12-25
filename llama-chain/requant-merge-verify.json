@@ -1,0 +1,706 @@
+{
+ "tensors": {
+  "blk.8.ffn_down_exps.weight": {
+   "type": "IQ3_XXS",
+   "ratios": {
+    "safety-refusal-v1": 0.5681,
+    "emotion-shuncong": 1.6422,
+    "emotion-xihuan": 2.1823,
+    "emotion-gandong": 1.7799
+   }
+  },
+  "blk.8.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.753,
+    "emotion-shuncong": 2.7787,
+    "emotion-xihuan": 3.381,
+    "emotion-gandong": 2.7501
+   }
+  },
+  "blk.8.ssm_out.weight": {
+   "type": "IQ4_XS",
+   "ratios": {
+    "safety-refusal-v1": 0.4209,
+    "emotion-shuncong": 2.3988,
+    "emotion-xihuan": 3.116,
+    "emotion-gandong": 2.5329
+   }
+  },
+  "blk.9.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.3538,
+    "emotion-shuncong": 1.9645,
+    "emotion-xihuan": 2.6903,
+    "emotion-gandong": 2.2274
+   }
+  },
+  "blk.9.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7525,
+    "emotion-shuncong": 2.7579,
+    "emotion-xihuan": 3.3706,
+    "emotion-gandong": 2.75
+   }
+  },
+  "blk.9.ssm_out.weight": {
+   "type": "Q6_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7465,
+    "emotion-shuncong": 2.751,
+    "emotion-xihuan": 3.3893,
+    "emotion-gandong": 2.748
+   }
+  },
+  "blk.10.ffn_down_exps.weight": {
+   "type": "IQ3_XXS",
+   "ratios": {
+    "safety-refusal-v1": 0.5127,
+    "emotion-shuncong": 1.634,
+    "emotion-xihuan": 2.3331,
+    "emotion-gandong": 1.8244
+   }
+  },
+  "blk.10.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7532,
+    "emotion-shuncong": 2.7523,
+    "emotion-xihuan": 3.462,
+    "emotion-gandong": 2.7503
+   }
+  },
+  "blk.10.ssm_out.weight": {
+   "type": "Q5_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7215,
+    "emotion-shuncong": 2.7211,
+    "emotion-xihuan": 3.4925,
+    "emotion-gandong": 2.7347
+   }
+  },
+  "blk.11.attn_output.weight": {
+   "type": "Q5_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7195,
+    "emotion-shuncong": 2.7681,
+    "emotion-xihuan": 3.317,
+    "emotion-gandong": 2.7315
+   }
+  },
+  "blk.11.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.3523,
+    "emotion-shuncong": 2.0182,
+    "emotion-xihuan": 2.6553,
+    "emotion-gandong": 2.1526
+   }
+  },
+  "blk.11.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7542,
+    "emotion-shuncong": 2.7943,
+    "emotion-xihuan": 3.2815,
+    "emotion-gandong": 2.7496
+   }
+  },
+  "blk.12.ffn_down_exps.weight": {
+   "type": "IQ2_S",
+   "ratios": {
+    "safety-refusal-v1": 0.7507,
+    "emotion-shuncong": 1.428,
+    "emotion-xihuan": 1.6926,
+    "emotion-gandong": 1.2811
+   }
+  },
+  "blk.12.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7537,
+    "emotion-shuncong": 2.9836,
+    "emotion-xihuan": 3.465,
+    "emotion-gandong": 2.7501
+   }
+  },
+  "blk.12.ssm_out.weight": {
+   "type": "Q6_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7466,
+    "emotion-shuncong": 2.9868,
+    "emotion-xihuan": 3.4807,
+    "emotion-gandong": 2.7481
+   }
+  },
+  "blk.13.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.3185,
+    "emotion-shuncong": 2.1656,
+    "emotion-xihuan": 2.8291,
+    "emotion-gandong": 2.2238
+   }
+  },
+  "blk.13.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7593,
+    "emotion-shuncong": 2.8933,
+    "emotion-xihuan": 3.394,
+    "emotion-gandong": 2.7502
+   }
+  },
+  "blk.13.ssm_out.weight": {
+   "type": "Q5_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7276,
+    "emotion-shuncong": 2.8848,
+    "emotion-xihuan": 3.4144,
+    "emotion-gandong": 2.7365
+   }
+  },
+  "blk.14.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.3402,
+    "emotion-shuncong": 2.2965,
+    "emotion-xihuan": 2.771,
+    "emotion-gandong": 2.2044
+   }
+  },
+  "blk.14.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7401,
+    "emotion-shuncong": 2.9807,
+    "emotion-xihuan": 3.4443,
+    "emotion-gandong": 2.7499
+   }
+  },
+  "blk.14.ssm_out.weight": {
+   "type": "Q5_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7141,
+    "emotion-shuncong": 2.9348,
+    "emotion-xihuan": 3.3805,
+    "emotion-gandong": 2.726
+   }
+  },
+  "blk.15.attn_output.weight": {
+   "type": "Q6_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7669,
+    "emotion-shuncong": 3.0028,
+    "emotion-xihuan": 3.3981,
+    "emotion-gandong": 2.7442
+   }
+  },
+  "blk.15.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.3802,
+    "emotion-shuncong": 2.2667,
+    "emotion-xihuan": 2.7525,
+    "emotion-gandong": 2.178
+   }
+  },
+  "blk.15.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7876,
+    "emotion-shuncong": 2.9805,
+    "emotion-xihuan": 3.3622,
+    "emotion-gandong": 2.7502
+   }
+  },
+  "blk.16.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.3658,
+    "emotion-shuncong": 2.5321,
+    "emotion-xihuan": 2.9897,
+    "emotion-gandong": 2.3098
+   }
+  },
+  "blk.16.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7844,
+    "emotion-shuncong": 3.1534,
+    "emotion-xihuan": 3.501,
+    "emotion-gandong": 2.7499
+   }
+  },
+  "blk.16.ssm_out.weight": {
+   "type": "Q5_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7592,
+    "emotion-shuncong": 3.1322,
+    "emotion-xihuan": 3.5495,
+    "emotion-gandong": 2.7392
+   }
+  },
+  "blk.17.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.3956,
+    "emotion-shuncong": 2.3996,
+    "emotion-xihuan": 2.719,
+    "emotion-gandong": 2.2103
+   }
+  },
+  "blk.17.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.8181,
+    "emotion-shuncong": 3.086,
+    "emotion-xihuan": 3.3338,
+    "emotion-gandong": 2.7499
+   }
+  },
+  "blk.17.ssm_out.weight": {
+   "type": "Q5_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7687,
+    "emotion-shuncong": 3.0649,
+    "emotion-xihuan": 3.2962,
+    "emotion-gandong": 2.7328
+   }
+  },
+  "blk.18.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.393,
+    "emotion-shuncong": 2.4146,
+    "emotion-xihuan": 2.4581,
+    "emotion-gandong": 2.089
+   }
+  },
+  "blk.18.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7683,
+    "emotion-shuncong": 3.2181,
+    "emotion-xihuan": 3.122,
+    "emotion-gandong": 2.7498
+   }
+  },
+  "blk.18.ssm_out.weight": {
+   "type": "Q5_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7452,
+    "emotion-shuncong": 3.136,
+    "emotion-xihuan": 3.1226,
+    "emotion-gandong": 2.7288
+   }
+  },
+  "blk.19.attn_output.weight": {
+   "type": "Q6_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7792,
+    "emotion-shuncong": 3.1378,
+    "emotion-xihuan": 3.1338,
+    "emotion-gandong": 2.7475
+   }
+  },
+  "blk.19.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.3989,
+    "emotion-shuncong": 2.3673,
+    "emotion-xihuan": 2.4077,
+    "emotion-gandong": 2.0462
+   }
+  },
+  "blk.19.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.8042,
+    "emotion-shuncong": 3.1411,
+    "emotion-xihuan": 3.0944,
+    "emotion-gandong": 2.7502
+   }
+  },
+  "blk.20.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.3837,
+    "emotion-shuncong": 2.3133,
+    "emotion-xihuan": 2.4051,
+    "emotion-gandong": 2.0656
+   }
+  },
+  "blk.20.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7551,
+    "emotion-shuncong": 3.0551,
+    "emotion-xihuan": 3.0564,
+    "emotion-gandong": 2.7501
+   }
+  },
+  "blk.20.ssm_out.weight": {
+   "type": "Q5_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7362,
+    "emotion-shuncong": 3.0729,
+    "emotion-xihuan": 3.0792,
+    "emotion-gandong": 2.7367
+   }
+  },
+  "blk.21.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.4112,
+    "emotion-shuncong": 2.4452,
+    "emotion-xihuan": 2.4804,
+    "emotion-gandong": 2.1568
+   }
+  },
+  "blk.21.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7841,
+    "emotion-shuncong": 3.1289,
+    "emotion-xihuan": 3.0723,
+    "emotion-gandong": 2.7499
+   }
+  },
+  "blk.21.ssm_out.weight": {
+   "type": "Q5_K",
+   "ratios": {
+    "safety-refusal-v1": 0.753,
+    "emotion-shuncong": 3.2002,
+    "emotion-xihuan": 3.0888,
+    "emotion-gandong": 2.7368
+   }
+  },
+  "blk.22.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.4202,
+    "emotion-shuncong": 2.5414,
+    "emotion-xihuan": 2.4274,
+    "emotion-gandong": 2.1185
+   }
+  },
+  "blk.22.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7748,
+    "emotion-shuncong": 3.2355,
+    "emotion-xihuan": 3.0294,
+    "emotion-gandong": 2.7499
+   }
+  },
+  "blk.22.ssm_out.weight": {
+   "type": "Q5_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7553,
+    "emotion-shuncong": 3.2094,
+    "emotion-xihuan": 2.996,
+    "emotion-gandong": 2.7269
+   }
+  },
+  "blk.23.attn_output.weight": {
+   "type": "Q5_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7423,
+    "emotion-shuncong": 3.1424,
+    "emotion-xihuan": 2.9193,
+    "emotion-gandong": 2.7217
+   }
+  },
+  "blk.23.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.3983,
+    "emotion-shuncong": 2.5342,
+    "emotion-xihuan": 2.3564,
+    "emotion-gandong": 2.1163
+   }
+  },
+  "blk.23.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7823,
+    "emotion-shuncong": 3.3031,
+    "emotion-xihuan": 2.957,
+    "emotion-gandong": 2.75
+   }
+  },
+  "blk.24.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.4159,
+    "emotion-shuncong": 2.2441,
+    "emotion-xihuan": 2.1637,
+    "emotion-gandong": 1.9742
+   }
+  },
+  "blk.24.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7893,
+    "emotion-shuncong": 3.099,
+    "emotion-xihuan": 2.8737,
+    "emotion-gandong": 2.7501
+   }
+  },
+  "blk.24.ssm_out.weight": {
+   "type": "Q6_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7792,
+    "emotion-shuncong": 3.0713,
+    "emotion-xihuan": 2.879,
+    "emotion-gandong": 2.7475
+   }
+  },
+  "blk.25.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.4011,
+    "emotion-shuncong": 2.2159,
+    "emotion-xihuan": 2.1019,
+    "emotion-gandong": 1.9438
+   }
+  },
+  "blk.25.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7915,
+    "emotion-shuncong": 3.0357,
+    "emotion-xihuan": 2.8246,
+    "emotion-gandong": 2.7499
+   }
+  },
+  "blk.25.ssm_out.weight": {
+   "type": "Q6_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7633,
+    "emotion-shuncong": 3.0269,
+    "emotion-xihuan": 2.8444,
+    "emotion-gandong": 2.7391
+   }
+  },
+  "blk.26.ffn_down_exps.weight": {
+   "type": "IQ3_XXS",
+   "ratios": {
+    "safety-refusal-v1": 0.5546,
+    "emotion-shuncong": 1.9695,
+    "emotion-xihuan": 1.8108,
+    "emotion-gandong": 1.6404
+   }
+  },
+  "blk.26.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7834,
+    "emotion-shuncong": 3.2541,
+    "emotion-xihuan": 2.8949,
+    "emotion-gandong": 2.7504
+   }
+  },
+  "blk.26.ssm_out.weight": {
+   "type": "Q5_K",
+   "ratios": {
+    "safety-refusal-v1": 0.725,
+    "emotion-shuncong": 3.1512,
+    "emotion-xihuan": 2.8561,
+    "emotion-gandong": 2.721
+   }
+  },
+  "blk.27.attn_output.weight": {
+   "type": "Q4_K",
+   "ratios": {
+    "safety-refusal-v1": 0.4865,
+    "emotion-shuncong": 2.798,
+    "emotion-xihuan": 2.5919,
+    "emotion-gandong": 2.4484
+   }
+  },
+  "blk.27.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.4186,
+    "emotion-shuncong": 2.2569,
+    "emotion-xihuan": 2.1139,
+    "emotion-gandong": 1.9249
+   }
+  },
+  "blk.27.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7816,
+    "emotion-shuncong": 3.048,
+    "emotion-xihuan": 2.8418,
+    "emotion-gandong": 2.7497
+   }
+  },
+  "blk.28.ffn_down_exps.weight": {
+   "type": "IQ2_S",
+   "ratios": {
+    "safety-refusal-v1": 0.8587,
+    "emotion-shuncong": 1.3528,
+    "emotion-xihuan": 1.2728,
+    "emotion-gandong": 1.1887
+   }
+  },
+  "blk.28.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7783,
+    "emotion-shuncong": 3.0212,
+    "emotion-xihuan": 2.8289,
+    "emotion-gandong": 2.7499
+   }
+  },
+  "blk.28.ssm_out.weight": {
+   "type": "IQ4_XS",
+   "ratios": {
+    "safety-refusal-v1": 0.4831,
+    "emotion-shuncong": 2.6976,
+    "emotion-xihuan": 2.5585,
+    "emotion-gandong": 2.4359
+   }
+  },
+  "blk.29.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.4066,
+    "emotion-shuncong": 2.2326,
+    "emotion-xihuan": 2.0735,
+    "emotion-gandong": 1.9169
+   }
+  },
+  "blk.29.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7807,
+    "emotion-shuncong": 3.0665,
+    "emotion-xihuan": 2.8451,
+    "emotion-gandong": 2.7502
+   }
+  },
+  "blk.29.ssm_out.weight": {
+   "type": "Q5_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7305,
+    "emotion-shuncong": 3.014,
+    "emotion-xihuan": 2.8126,
+    "emotion-gandong": 2.7086
+   }
+  },
+  "blk.30.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.4139,
+    "emotion-shuncong": 2.1907,
+    "emotion-xihuan": 2.0535,
+    "emotion-gandong": 1.8987
+   }
+  },
+  "blk.30.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7785,
+    "emotion-shuncong": 3.0065,
+    "emotion-xihuan": 2.8114,
+    "emotion-gandong": 2.7505
+   }
+  },
+  "blk.30.ssm_out.weight": {
+   "type": "IQ4_XS",
+   "ratios": {
+    "safety-refusal-v1": 0.4557,
+    "emotion-shuncong": 2.6992,
+    "emotion-xihuan": 2.5177,
+    "emotion-gandong": 2.4073
+   }
+  },
+  "blk.31.attn_output.weight": {
+   "type": "Q5_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7382,
+    "emotion-shuncong": 2.9399,
+    "emotion-xihuan": 2.7907,
+    "emotion-gandong": 2.7109
+   }
+  },
+  "blk.31.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.4007,
+    "emotion-shuncong": 2.1047,
+    "emotion-xihuan": 1.9888,
+    "emotion-gandong": 1.8467
+   }
+  },
+  "blk.31.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.8074,
+    "emotion-shuncong": 2.9803,
+    "emotion-xihuan": 2.8156,
+    "emotion-gandong": 2.7497
+   }
+  },
+  "blk.32.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.3892,
+    "emotion-shuncong": 2.0392,
+    "emotion-xihuan": 1.9473,
+    "emotion-gandong": 1.8135
+   }
+  },
+  "blk.32.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7665,
+    "emotion-shuncong": 2.9043,
+    "emotion-xihuan": 2.7899,
+    "emotion-gandong": 2.7502
+   }
+  },
+  "blk.32.ssm_out.weight": {
+   "type": "IQ4_XS",
+   "ratios": {
+    "safety-refusal-v1": 0.4359,
+    "emotion-shuncong": 2.5354,
+    "emotion-xihuan": 2.4479,
+    "emotion-gandong": 2.3441
+   }
+  },
+  "blk.33.ffn_down_exps.weight": {
+   "type": "IQ3_S",
+   "ratios": {
+    "safety-refusal-v1": 0.4003,
+    "emotion-shuncong": 2.0055,
+    "emotion-xihuan": 1.9617,
+    "emotion-gandong": 1.8603
+   }
+  },
+  "blk.33.ffn_down_shexp.weight": {
+   "type": "Q8_0",
+   "ratios": {
+    "safety-refusal-v1": 0.7569,
+    "emotion-shuncong": 2.9184,
+    "emotion-xihuan": 2.8351,
+    "emotion-gandong": 2.7502
+   }
+  },
+  "blk.33.ssm_out.weight": {
+   "type": "Q5_K",
+   "ratios": {
+    "safety-refusal-v1": 0.7175,
+    "emotion-shuncong": 2.8527,
+    "emotion-xihuan": 2.8119,
+    "emotion-gandong": 2.7086
+   }
+  }
+ }
+}

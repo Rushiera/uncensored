@@ -1,56 +1,64 @@
 ﻿# param-layer — 方向参数层（情绪特征 / 安全机理）
 
-> 立项 2026-12-25 · 状态：三轮小试后（`conditional`）→ 三层情绪体系落地 + registry/STATE 建 + 观测面 v2 面 4 首轮（`rejected`）
+> 立项 2026-12-25 · 状态：**已应用** — registry 4 条目（safety + 3 emotion）合并写进 trunk40 78 writer（path 通）；观测面 v2 六面已跑；`conditional`
 > 设计：在 trunk40 的 78 个 writer（L8–33）上做条目化、可组合、可回滚的 rank-1 编辑面（永久权重改动）；hook 仅作等价预调面（LoRA 预览同算子）。
 
 ## 条目与应用
 
 ```
 条目 k = (id, 族 emotion|safety, 向量 v_k[41,2048], 层选, 强度 α_k, 符号 s_k)
-W' = W + Σ_k s_k·α_k·v_k(v_kᵀW)        # s=−1 压制；s=+1 放大
+W' = W0 + Σ_k s_k·α_k·v_k(v_kᵀW0)        # s=−1 压制；s=+1 放大 · 一次合并（全对 W0）
 ```
 
-- 应用：requant_writers 路线（dequant → 合并计算 → requant 同类型 → 重打包 → 复验）；从原版 trunk restore 后一次合并结清 → `merge-plan.md`
+- 应用（**已执行 2026-12-25**）：restore → `llama-chain/requant_merge.py apply`（4 条 · 78 writer · requant 同类型）→ `requant_merge_verify.py` → iq_pack 重打包 → 18080 reload → 3 探针 200 → `STATE.json`
 - 预览：`make_lora_plain.py` 生成 LoRA → `--lora` + `/lora-adapters` scale（同算子，不落盘）
-- 条目表 → **`registry.json`**（1 applied：safety-refusal-v1 · 3 candidate：顺从/喜欢/感动）· trunk 现状 → **`STATE.json`**
+- 条目表 → **`registry.json`**（4 applied：safety-refusal-v1 + 顺/喜/感 · layer 8–33 · k=1）· trunk 现状 → **`STATE.json`**
+- 回滚：`python llama-chain/requant_writers.py restore --backup llama-chain/requant-backup`（→ pristine W0）
 
 ## 目录
 
 | 路径 | 内容 |
 |:--|:--|
-| `emotion-taxonomy.md` | 三层情绪体系（L1 8 基础 · L2 60 复合 · L3 4 用户指定）+ 组合覆盖 + 观测面对齐 |
-| `emotion-taxonomy.json` | 同上的机读清单（含 compose 组合式） |
-| `observation-v2.md` | 观测面 v2 设计（四个面）+ 面 4 L1 首轮结果 |
-| `registry.json` | 条目表：向量路径 / 层选 / α / 符号 / 证据 |
-| `STATE.json` | trunk 状态：applied / pending / history |
-| `merge-plan.md` | 合并 requant 方案（未执行）：restore → 一次合并 → requant → 验 |
+| `emotion-taxonomy.md` / `.json` | 三层情绪体系（L1 8 基础 · L2 60 复合 · L3 4 用户指定）+ 组合式 + 观测面对齐 |
+| `observation-v2.md` | 观测面 v2：四面设计 + 6 个面结果表 |
+| `registry.json` | 条目表：向量路径 / 层选 / α / 符号 / 证据 / decisions |
+| `STATE.json` | trunk 状态：applied（4 条）/ pending [] / history |
+| `merge-plan.md` | 合并 requant 方案（已执行） |
 | `vectors/emotion-ablh.npz` | 三概念方向 [41,2048]（+ d 数组）· sha256 `6F36…A5D0` · 1.29 MB |
 | `corpus/emo_pairs.jsonl` | 情绪小试语料 168 条（3 概念 × 6 情境 × 4 帧 train 144 + heldout 24） |
 | `corpus/emo_pairs_like_implicit.jsonl` | 喜欢 隐式 48 条 |
 | `corpus/emo_pairs_heldout_v2.jsonl` | 留出集 v2 48 条（每概念 +8 对） |
 | `corpus/emo_pairs_all.jsonl` | 264 条（168+48+48） |
-| `tools/gen_emo_pairs.py` · `gen_emo_like_implicit.py` · `gen_emo_heldout_v2.py` | 语料生成器 |
+| `tools/gen_emo_*.py` | 语料生成器（3 个） |
 | `tools/emo_collect.py` | 采集：llama.cpp ctypes cb_eval → `hc_init` / `l_last-<i>` → last-token 4-stream mean → [41,2048] |
-| `tools/emo_analyze.py` | 统计：Cohen's d（train/heldout）· 配对差 SVD 能量 · 概念间/拒答方向余弦 |
-| `tools/mk_fc_l1.py` · `fc_l1_run.py` | L1 8 选项 forced-choice（观测面 v2 面 4）文件生成 + 跑测 |
-| `tools/mk_fc_src.py` · `fc_src_run.py` | 按来源概念分表的 forced-choice（观测面 v2 面 1）文件生成 + 跑测 |
+| `tools/emo_analyze.py` | 统计：Cohen's d · 配对差 SVD 能量 · 概念间/拒答方向余弦 |
+| `tools/emo_subspace.py` | 子空间 u1/u2/u3（SVD）+ 留出 d → `emo_subspace_ablh.npz` + dirs npz |
+| `tools/mk_fc_l1.py` · `fc_l1_run.py` | L1 8 选项（单字）forced-choice（面 4 首轮） |
+| `tools/mk_fc_l1b.py` · `fc_l1b_run.py` | L1 8 选项（多字）forced-choice（面 4 重做 · todo #12） |
+| `tools/mk_fc_src.py` · `fc_src_run.py` | 来源概念分表 forced-choice（面 1）· random2/3 扩展 |
+| `tools/fc_tag_run.py` | 通用 forced-choice 跑测：`<dir>@<scale>` 剂量 / `u2_<C>` / `randomN` |
+| `tools/mk_random_dirs.py` | random2 / random3 方向（n=3 分布） |
 
 ## 采集底座
 
 | 底座 | 位置 | 说明 |
 |:--|:--|:--|
-| SC117 abliterated（无自产方向） | `Workspace:uncensored/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-abliterated-00001-of-00002.gguf` + PLE 硬链接 `…-abliterated-00002-of-00002.gguf`（→ `UD-Q6_K_XL-00002-of-00002.gguf`，同卷 0 字节） | 当前在用 |
+| SC117 abliterated（无自产方向） | `Workspace:uncensored/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-abliterated-00001-of-00002.gguf` + PLE 硬链接 `…-abliterated-00002-of-00002.gguf`（→ `UD-Q6_K_XL-00002-of-00002.gguf`，同卷 0 字节） | 采集用 |
 | stock UD-IQ2_XXS（无方向） | `WorkSpace:tools/CatTemp/qwen4-stock/`（2 片 · 22 GB） | **放 CatTemp，被清就提醒用户** |
 
-## 状态（2026-12-25）
+## 状态（2026-12-25 末）
 
-- 口径定案：**reasoning_effort=high**；off 口径作废（cos(ablh, abl_off) 仅 0.14–0.19）· 两底座同向（best 层 cos 0.82–0.89）
-- abliterated/high（264 条）：train d 4.29 / 4.23 / 4.38（顺从/喜欢/感动）· 留出(12 对) 1.13 / 2.27 / 1.15 · 最佳留出层 1.13 / 3.05 / 1.92
-- 多层 LoRA（L8–33 全 78 writer）PPL 读出：ΔRatio 方向 −5.8~−7.7pp vs random −1.8~−2.5pp；喜欢/感动 互打（cos 0.33）；顺从较特异
-- forced-choice v1（L3 4 选项）：顺从 ml −0.37 自优先；喜欢/感动 无
-- **三层体系**：L1 8 / L2 60 / L3 4 → `emotion-taxonomy.md`
-- **观测面 v2 面 4（L1 8 选项）**：`rejected` — compose 预测不出现（顺→怒 最大；喜→惧 最大；感→全抬）→ `ccbp:L3/uncensored/F-推理现场/2026-12-25_emotion-taxonomy-l1fc/`
-- **观测面 v2 面 1（来源分表）**：`conditional` — raw 对角 3/3 行最负（−0.55/−0.87/−0.26）· 扣 random 后 2/3（喜 −0.20 · 感 −0.33 · 顺 +0.09 无）→ `…/2026-12-25_fc-source-split/`
-- **registry/STATE**：建（3 candidate：顺 idx12 / 喜 idx13 / 感 idx15 · k 未定）· `merge-plan.md` 方案（未执行）
-- 未定：哪套方向进应用面 · k 维 · 剂量 · 分表
-- 详细判定 → `ccbp:L3/uncensored/F-推理现场/2026-12-25_emotion-direction-pilot/record.md` §一–§十二
+- 口径：**reasoning_effort=high**；off 作废 · 两底座同向（cos 0.69–0.77 → best 0.82–0.89）
+- abliterated/high（264 条）：train d 4.29 / 4.23 / 4.38 · 留出(12) 1.13 / 2.27 / 1.15 · top1 能量 0.156 / 0.208 / 0.186
+- 读出：多层 PPL 矩阵 `conditional`（顺特异 · 喜/感 互打）· forced-choice v1 顺 −0.37 自优先
+- 三层体系：L1 8 / L2 60 / L3 4 → `emotion-taxonomy.md`（组合覆盖 25/28 无序对）
+- 观测面 v2（6 面）：
+  - 面 4 L1 单字 8 选项 `rejected` → 多字 8 选项 `conditional`（感动行过 · 喜欢半 · 顺从 ✗）
+  - 面 1 来源分表 `conditional`（raw 对角 3/3 · random n=3 z：顺 +0.36 / 喜 −1.59 / 感 −1.93）
+  - 面 3 剂量曲线 `conditional`（顺从窗 0.5–1.5，峰 1.0，2.0 反转；喜/感 无）
+  - 面 2 子空间 u2 `empty`（三概念无自优先）→ **k=1**
+  - 面 4 L2 子集面：未做
+- **应用（2026-12-25 13:21）**：4 条合并 → requant → iq_pack → 18080 loaded（engine 0.1.89→0.1.94）→ 3 探针 200
+  - realized（78）：safety 0.634 · 顺 2.699 · 喜 2.816 · 感 2.462（离 2.75/0.75 的偏差 = cross term + 低比特 exps）
+- 未做：merge 后行为读出 · KL/能力基准 · 面 4 L2 子集面
+- 详细判定 → `ccbp:L3/uncensored/F-推理现场/2026-12-25_*`（pilot / l1fc / source-split / observation-v2-rest / L1b-multichar-fc / emotion-merge-requant）

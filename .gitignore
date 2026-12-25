@@ -8,3 +8,4 @@ llama-chain/pylibs/
 llama-chain/data/
 llama-chain/requant-backup/
 llama-chain/models/
+__pycache__/

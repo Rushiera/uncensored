@@ -3,12 +3,15 @@
   "updated": "2026-12-25",
   "trunk": {
     "file": "workspace:uncensored/Strata-data/models/qwen4-35b-a3b/trunk40-GSQ-RCO-IQ3_XXS-abliterated.gguf",
-    "applied": ["safety-refusal-v1"],
+    "applied": ["safety-refusal-v1", "emotion-shuncong", "emotion-xihuan", "emotion-gandong"],
     "formula": "W' = W0 + Σ_k s_k·α_k·v_k(v_kᵀW0) · one pass · 78 writers L8–33",
     "backup": "workspace:uncensored/llama-chain/requant-backup/",
-    "restore": "python llama-chain/requant_writers.py restore --backup llama-chain/requant-backup"
+    "restore": "python llama-chain/requant_writers.py restore --backup llama-chain/requant-backup",
+    "merge_manifest": "workspace:uncensored/llama-chain/requant-merge-manifest.json",
+    "merge_verify": "workspace:uncensored/llama-chain/requant-merge-verify.json",
+    "merge_applied_at": "2026-12-25 13:21"
   },
-  "pending": ["emotion-shuncong", "emotion-xihuan", "emotion-gandong"],
+  "pending": [],
   "history": [
     {
       "date": "2026-12-22",
@@ -19,6 +22,11 @@
       "date": "2026-12-25",
       "change": "registry/STATE 建（entries: 1 applied + 3 candidate）· 未动 trunk",
       "record": "param-layer/merge-plan.md"
+    },
+    {
+      "date": "2026-12-25",
+      "change": "3 emotion entries selected+applied（多层 L8–33 · k=1 · α1.75 · s+1）· restore → merge → verify 78/78 → iq_pack → 18080 reload（engine 0.1.94）· 3 探针 200",
+      "record": "ccbp:L3/uncensored/F-推理现场/2026-12-25_emotion-merge-requant/"
     }
   ]
 }

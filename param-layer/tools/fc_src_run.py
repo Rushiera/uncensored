@@ -29,8 +29,9 @@ ALL = [f"{s}:{o}" for s in SRCS for o in OPTS]
 def spec_of(cond):
     if cond == "base":
         return None
-    if cond == "random":
-        ml = [LHI + "emo_random_ml_8_16.gguf", LHI + "emo_random_ml_17_24.gguf", LHI + "emo_random_ml_25_33.gguf"]
+    if cond.startswith("random"):
+        sfx = "" if cond == "random" else cond[len("random"):]
+        ml = [LHI + f"emo_random{sfx}_ml_{a}_{b}.gguf" for a, b in [("8", "16"), ("17", "24"), ("25", "33")]]
     else:
         ml = [LHI + f"emo_high_{cond}_ml_{a}_{b}.gguf" for a, b in [("8", "16"), ("17", "24"), ("25", "33")]]
     return ",".join(x + ":1" for x in ml)

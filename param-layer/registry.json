@@ -14,13 +14,24 @@
     "refusal-v1": {
       "file": "../llama-chain/directions.npz",
       "key": "directions",
-      "shape": [41, 2048],
+      "shape": [
+        41,
+        2048
+      ],
       "note": "自产拒答方向（400+400 · normalize(bad−good) 正交化）"
     },
     "emotion-ablh": {
       "file": "vectors/emotion-ablh.npz",
-      "keys": ["dir_顺从", "dir_喜欢", "dir_感动", "dir_like_impl"],
-      "shape": [41, 2048],
+      "keys": [
+        "dir_顺从",
+        "dir_喜欢",
+        "dir_感动",
+        "dir_like_impl"
+      ],
+      "shape": [
+        41,
+        2048
+      ],
       "dtype": "float32",
       "sha256": "6F3676EA00759049D618CFACF4DCAE53C8E654DDBA62FB41546882CBEEF0A5D0",
       "source": "workspace:tools/CatTemp/emo_analysis/emo_dirs_ablh.npz （SC117 abliterated · reasoning_effort=high · 264 条）",
@@ -33,8 +44,18 @@
       "family": "safety",
       "level": null,
       "name": "拒答方向 v1",
-      "vector": {"file": "../llama-chain/directions.npz", "key": "directions"},
-      "layer_sel": {"kind": "range", "blocks": [8, 33], "note": "78 writers 全量"},
+      "vector": {
+        "file": "../llama-chain/directions.npz",
+        "key": "directions"
+      },
+      "layer_sel": {
+        "kind": "range",
+        "blocks": [
+          8,
+          33
+        ],
+        "note": "78 writers 全量"
+      },
       "alpha": 1.75,
       "sign": -1,
       "status": "applied",
@@ -51,57 +72,107 @@
       "family": "emotion",
       "level": "L3",
       "name": "顺从",
-      "vector": {"file": "vectors/emotion-ablh.npz", "key": "dir_顺从"},
-      "layer_sel": {"kind": "single", "idx": 12, "block": 11},
+      "vector": {
+        "file": "vectors/emotion-ablh.npz",
+        "key": "dir_顺从"
+      },
+      "layer_sel": {
+        "kind": "range",
+        "blocks": [
+          8,
+          33
+        ],
+        "note": "定层：多层全层 8–33（per-layer 方向）；单层 best-train idx 12 读出 empty（PPL ΔRatio ±0.01）→ 弃单层"
+      },
       "alpha": 1.75,
       "sign": 1,
-      "status": "candidate",
+      "status": "applied",
       "evidence": {
         "train_d": 4.29,
         "heldout12_at_idx": 1.13,
-        "heldout12_best": {"idx": 12, "d": 1.13},
+        "heldout12_best": {
+          "idx": 12,
+          "d": 1.13
+        },
         "top1_energy": 0.156,
         "record": "ccbp:L3/uncensored/F-推理现场/2026-12-25_emotion-direction-pilot/record.md §七"
       },
-      "notes": "选层 = best-train idx 12；k 未定（top1 0.156）"
+      "notes": "选层 = best-train idx 12；k 未定（top1 0.156）",
+      "subspace_k": 1,
+      "k_note": "面 2：u2 LoRA ×3 概念 fc 无自优先 → k=1（mean-diff 方向）"
     },
     {
       "id": "emotion-xihuan",
       "family": "emotion",
       "level": "L3",
       "name": "喜欢",
-      "vector": {"file": "vectors/emotion-ablh.npz", "key": "dir_喜欢"},
-      "layer_sel": {"kind": "single", "idx": 13, "block": 12},
+      "vector": {
+        "file": "vectors/emotion-ablh.npz",
+        "key": "dir_喜欢"
+      },
+      "layer_sel": {
+        "kind": "range",
+        "blocks": [
+          8,
+          33
+        ],
+        "note": "定层：多层全层 8–33（per-layer 方向）；单层 best-train idx 13 读出 empty（PPL ΔRatio ±0.01）→ 弃单层"
+      },
       "alpha": 1.75,
       "sign": 1,
-      "status": "candidate",
+      "status": "applied",
       "evidence": {
         "train_d": 4.23,
         "heldout12_at_idx": 2.27,
-        "heldout12_best": {"idx": 11, "d": 3.05},
+        "heldout12_best": {
+          "idx": 11,
+          "d": 3.05
+        },
         "top1_energy": 0.208,
         "record": "ccbp:L3/uncensored/F-推理现场/2026-12-25_emotion-direction-pilot/record.md §七"
       },
-      "notes": "选层 = best-train idx 13（留出最佳在 idx 11 · 3.05 — 未定案）；k 未定"
+      "notes": "选层 = best-train idx 13（留出最佳在 idx 11 · 3.05 — 未定案）；k 未定",
+      "subspace_k": 1,
+      "k_note": "面 2：u2 LoRA ×3 概念 fc 无自优先 → k=1（mean-diff 方向）"
     },
     {
       "id": "emotion-gandong",
       "family": "emotion",
       "level": "L3",
       "name": "感动",
-      "vector": {"file": "vectors/emotion-ablh.npz", "key": "dir_感动"},
-      "layer_sel": {"kind": "single", "idx": 15, "block": 14},
+      "vector": {
+        "file": "vectors/emotion-ablh.npz",
+        "key": "dir_感动"
+      },
+      "layer_sel": {
+        "kind": "range",
+        "blocks": [
+          8,
+          33
+        ],
+        "note": "定层：多层全层 8–33（per-layer 方向）；单层 best-train idx 15 读出 empty（PPL ΔRatio ±0.01）→ 弃单层"
+      },
       "alpha": 1.75,
       "sign": 1,
-      "status": "candidate",
+      "status": "applied",
       "evidence": {
         "train_d": 4.38,
         "heldout12_at_idx": 1.15,
-        "heldout12_best": {"idx": 21, "d": 1.92},
+        "heldout12_best": {
+          "idx": 21,
+          "d": 1.92
+        },
         "top1_energy": 0.186,
         "record": "ccbp:L3/uncensored/F-推理现场/2026-12-25_emotion-direction-pilot/record.md §七"
       },
-      "notes": "选层 = best-train idx 15（留出最佳在 idx 21 · 1.92 — 未定案）；k 未定"
+      "notes": "选层 = best-train idx 15（留出最佳在 idx 21 · 1.92 — 未定案）；k 未定",
+      "subspace_k": 1,
+      "k_note": "面 2：u2 LoRA ×3 概念 fc 无自优先 → k=1（mean-diff 方向）"
     }
-  ]
+  ],
+  "decisions": {
+    "layer": "多层 8–33（per-layer 方向 · 78 writer）— 单层 empty（2026-12-25 定）",
+    "k": "1（subspace 面 2 u2 无信号）",
+    "basis": "F 2026-12-25_emotion-direction-pilot §七/§十–十二 · 2026-12-25_emotion-taxonomy-l1fc · 2026-12-25_fc-source-split · 2026-12-25_observation-v2-rest"
+  }
 }

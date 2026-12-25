@@ -1,0 +1,1284 @@
+{
+ "entries": [
+  "safety-refusal-v1",
+  "emotion-shuncong",
+  "emotion-xihuan",
+  "emotion-gandong"
+ ],
+ "tensors": {
+  "blk.8.ffn_down_exps.weight": {
+   "name": "blk.8.ffn_down_exps.weight",
+   "type": "IQ3_XXS",
+   "nbytes": 102760448,
+   "offset": 3864548672,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 78.06707651084034,
+    "emotion-shuncong|a0": 96.05051356883133,
+    "emotion-xihuan|a0": 100.6246543024498,
+    "emotion-gandong|a0": 177.59556365640128,
+    "safety-refusal-v1|a1s": 3.080777323364731,
+    "emotion-shuncong|a1s": 31.374409552024233,
+    "emotion-xihuan|a1s": 61.71531204733397,
+    "emotion-gandong|a1s": 70.89617700054922
+   }
+  },
+  "blk.8.ffn_down_shexp.weight": {
+   "name": "blk.8.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 3967309120,
+   "stats": {
+    "safety-refusal-v1|a0": 0.2928768864019067,
+    "emotion-shuncong|a0": 0.31331817711232063,
+    "emotion-xihuan|a0": 0.3203594897686957,
+    "emotion-gandong|a0": 0.5567459218074795,
+    "safety-refusal-v1|a1": 0.1660742963369165,
+    "emotion-shuncong|a1": 2.41916056077672,
+    "emotion-xihuan|a1": 3.6620940765720835,
+    "emotion-gandong|a1": 4.210690340838304
+   }
+  },
+  "blk.8.ssm_out.weight": {
+   "name": "blk.8.ssm_out.weight",
+   "type": "IQ4_XS",
+   "nbytes": 4456448,
+   "offset": 4154165312,
+   "stats": {
+    "safety-refusal-v1|a0": 2.2543503956933524,
+    "emotion-shuncong|a0": 2.8927768861398646,
+    "emotion-xihuan|a0": 3.004605846345944,
+    "emotion-gandong|a0": 5.836620322507533,
+    "safety-refusal-v1|a1": 0.39937502030492855,
+    "emotion-shuncong|a1": 16.645563983640074,
+    "emotion-xihuan|a1": 29.1727028073416,
+    "emotion-gandong|a1": 37.444948457758
+   }
+  },
+  "blk.9.ffn_down_exps.weight": {
+   "name": "blk.9.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 4171991104,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 82.59446924261644,
+    "emotion-shuncong|a0": 105.5430442758135,
+    "emotion-xihuan|a0": 109.16875886724154,
+    "emotion-gandong|a0": 199.19614540644267,
+    "safety-refusal-v1|a1s": 1.3251142283666462,
+    "emotion-shuncong|a1s": 49.156613348715226,
+    "emotion-xihuan|a1s": 89.78317244009327,
+    "emotion-gandong|a1s": 110.23560996875834
+   }
+  },
+  "blk.9.ffn_down_shexp.weight": {
+   "name": "blk.9.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 4287334464,
+   "stats": {
+    "safety-refusal-v1|a0": 0.30310583169969685,
+    "emotion-shuncong|a0": 0.35663212890229434,
+    "emotion-xihuan|a0": 0.3277795292330075,
+    "emotion-gandong|a0": 0.56579449373772,
+    "safety-refusal-v1|a1": 0.17164629104018625,
+    "emotion-shuncong|a1": 2.712484092923072,
+    "emotion-xihuan|a1": 3.723859876657931,
+    "emotion-gandong|a1": 4.278756969964414
+   }
+  },
+  "blk.9.ssm_out.weight": {
+   "name": "blk.9.ssm_out.weight",
+   "type": "Q6_K",
+   "nbytes": 6881280,
+   "offset": 4440636224,
+   "stats": {
+    "safety-refusal-v1|a0": 2.237387362779133,
+    "emotion-shuncong|a0": 3.3168750375396474,
+    "emotion-xihuan|a0": 3.306873684275049,
+    "emotion-gandong|a0": 6.164168195668485,
+    "safety-refusal-v1|a1": 1.2468060807273948,
+    "emotion-shuncong|a1": 25.101213906497414,
+    "emotion-xihuan|a1": 37.987236232759905,
+    "emotion-gandong|a1": 46.549581231639046
+   }
+  },
+  "blk.10.ffn_down_exps.weight": {
+   "name": "blk.10.ffn_down_exps.weight",
+   "type": "IQ3_XXS",
+   "nbytes": 102760448,
+   "offset": 4464819008,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 77.64941377141494,
+    "emotion-shuncong|a0": 103.0421317804236,
+    "emotion-xihuan|a0": 106.37888731498283,
+    "emotion-gandong|a0": 208.08771256636282,
+    "safety-refusal-v1|a1s": 2.549283113150172,
+    "emotion-shuncong|a1s": 35.16981765683245,
+    "emotion-xihuan|a1s": 72.55823565393608,
+    "emotion-gandong|a1s": 89.25247849270026
+   }
+  },
+  "blk.10.ffn_down_shexp.weight": {
+   "name": "blk.10.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 4567579456,
+   "stats": {
+    "safety-refusal-v1|a0": 0.28095855196620345,
+    "emotion-shuncong|a0": 0.3009159348327487,
+    "emotion-xihuan|a0": 0.40593152712154157,
+    "emotion-gandong|a0": 0.7053015012727213,
+    "safety-refusal-v1|a1": 0.15939217175058132,
+    "emotion-shuncong|a1": 2.279418075158159,
+    "emotion-xihuan|a1": 4.865327326538784,
+    "emotion-gandong|a1": 5.334917331457969
+   }
+  },
+  "blk.10.ssm_out.weight": {
+   "name": "blk.10.ssm_out.weight",
+   "type": "Q5_K",
+   "nbytes": 5767168,
+   "offset": 4754435648,
+   "stats": {
+    "safety-refusal-v1|a0": 2.2267798548916033,
+    "emotion-shuncong|a0": 3.1467265215586924,
+    "emotion-xihuan|a0": 3.4786350783548077,
+    "emotion-gandong|a0": 7.01121811507417,
+    "safety-refusal-v1|a1": 1.1591525004311016,
+    "emotion-shuncong|a1": 23.299138061393503,
+    "emotion-xihuan|a1": 42.43152909438775,
+    "emotion-gandong|a1": 52.43302945474946
+   }
+  },
+  "blk.11.attn_output.weight": {
+   "name": "blk.11.attn_output.weight",
+   "type": "Q5_K",
+   "nbytes": 5767168,
+   "offset": 4762300992,
+   "stats": {
+    "safety-refusal-v1|a0": 2.906071055037855,
+    "emotion-shuncong|a0": 3.9933063871058585,
+    "emotion-xihuan|a0": 4.440798364799714,
+    "emotion-gandong|a0": 7.134186543025741,
+    "safety-refusal-v1|a1": 1.5045125982237155,
+    "emotion-shuncong|a1": 30.598104691376342,
+    "emotion-xihuan|a1": 48.8611544564956,
+    "emotion-gandong|a1": 53.22946481320692
+   }
+  },
+  "blk.11.ffn_down_exps.weight": {
+   "name": "blk.11.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 4779603520,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 77.5353480133414,
+    "emotion-shuncong|a0": 102.9323505553872,
+    "emotion-xihuan|a0": 112.19459427457247,
+    "emotion-gandong|a0": 195.71441276472763,
+    "safety-refusal-v1|a1s": 1.245502216032638,
+    "emotion-shuncong|a1s": 51.16318311276907,
+    "emotion-xihuan|a1s": 102.45672815470387,
+    "emotion-gandong|a1s": 115.72049574454442
+   }
+  },
+  "blk.11.ffn_down_shexp.weight": {
+   "name": "blk.11.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 4894946880,
+   "stats": {
+    "safety-refusal-v1|a0": 0.21464269171525696,
+    "emotion-shuncong|a0": 0.29738302360793273,
+    "emotion-xihuan|a0": 0.3073895356120535,
+    "emotion-gandong|a0": 0.4931290333569513,
+    "safety-refusal-v1|a1": 0.12209981445714334,
+    "emotion-shuncong|a1": 2.322054188374042,
+    "emotion-xihuan|a1": 3.310096226097016,
+    "emotion-gandong|a1": 3.728315422086701
+   }
+  },
+  "blk.12.ffn_down_exps.weight": {
+   "name": "blk.12.ffn_down_exps.weight",
+   "type": "IQ2_S",
+   "nbytes": 85983232,
+   "offset": 5101333056,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 77.57360787058737,
+    "emotion-shuncong|a0": 104.95132016724727,
+    "emotion-xihuan|a0": 120.2400743530236,
+    "emotion-gandong|a0": 215.3906845102378,
+    "safety-refusal-v1|a1s": 5.466563604417576,
+    "emotion-shuncong|a1s": 25.02005332956408,
+    "emotion-xihuan|a1s": 40.59376586339075,
+    "emotion-gandong|a1s": 42.15320037427365
+   }
+  },
+  "blk.12.ffn_down_shexp.weight": {
+   "name": "blk.12.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 5187316288,
+   "stats": {
+    "safety-refusal-v1|a0": 0.2718980565502119,
+    "emotion-shuncong|a0": 0.4725345652372459,
+    "emotion-xihuan|a0": 0.42802605063300864,
+    "emotion-gandong|a0": 0.7440976040939304,
+    "safety-refusal-v1|a1": 0.15444822415868611,
+    "emotion-shuncong|a1": 4.206437586111226,
+    "emotion-xihuan|a1": 5.139020537785756,
+    "emotion-gandong|a1": 5.627477626667191
+   }
+  },
+  "blk.12.ssm_out.weight": {
+   "name": "blk.12.ssm_out.weight",
+   "type": "Q6_K",
+   "nbytes": 6881280,
+   "offset": 5357395264,
+   "stats": {
+    "safety-refusal-v1|a0": 2.6191110001620195,
+    "emotion-shuncong|a0": 3.88806793387543,
+    "emotion-xihuan|a0": 4.17115609786501,
+    "emotion-gandong|a0": 7.57825612357049,
+    "safety-refusal-v1|a1": 1.4597657983427026,
+    "emotion-shuncong|a1": 34.68595341737861,
+    "emotion-xihuan|a1": 50.53537939792883,
+    "emotion-gandong|a1": 57.23103192098435
+   }
+  },
+  "blk.13.ffn_down_exps.weight": {
+   "name": "blk.13.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 5381578048,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 74.75844704224897,
+    "emotion-shuncong|a0": 111.75143016722595,
+    "emotion-xihuan|a0": 131.28935908415488,
+    "emotion-gandong|a0": 223.00330917565023,
+    "safety-refusal-v1|a1s": 0.9317877502924963,
+    "emotion-shuncong|a1s": 63.50568893553489,
+    "emotion-xihuan|a1s": 122.16339664840727,
+    "emotion-gandong|a1s": 129.1706929419654
+   }
+  },
+  "blk.13.ffn_down_shexp.weight": {
+   "name": "blk.13.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 5496921408,
+   "stats": {
+    "safety-refusal-v1|a0": 0.26045663637199656,
+    "emotion-shuncong|a0": 0.43427813556325034,
+    "emotion-xihuan|a0": 0.3926961460267101,
+    "emotion-gandong|a0": 0.6005852054745437,
+    "safety-refusal-v1|a1": 0.15014643801375196,
+    "emotion-shuncong|a1": 3.6353974777112086,
+    "emotion-xihuan|a1": 4.523459690058122,
+    "emotion-gandong|a1": 4.54244491716241
+   }
+  },
+  "blk.13.ssm_out.weight": {
+   "name": "blk.13.ssm_out.weight",
+   "type": "Q5_K",
+   "nbytes": 5767168,
+   "offset": 5717332032,
+   "stats": {
+    "safety-refusal-v1|a0": 2.2016375616552684,
+    "emotion-shuncong|a0": 3.493248821954783,
+    "emotion-xihuan|a0": 3.960379383048986,
+    "emotion-gandong|a0": 6.505303273899129,
+    "safety-refusal-v1|a1": 1.1657059394603504,
+    "emotion-shuncong|a1": 29.07125657509438,
+    "emotion-xihuan|a1": 46.17143052316134,
+    "emotion-gandong|a1": 48.71468050879919
+   }
+  },
+  "blk.14.ffn_down_exps.weight": {
+   "name": "blk.14.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 5740400704,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 71.01618105869406,
+    "emotion-shuncong|a0": 106.004164591135,
+    "emotion-xihuan|a0": 121.39211502601592,
+    "emotion-gandong|a0": 204.77248455893383,
+    "safety-refusal-v1|a1s": 1.0288520384767346,
+    "emotion-shuncong|a1s": 70.11730152725514,
+    "emotion-xihuan|a1s": 114.86746488426074,
+    "emotion-gandong|a1s": 123.53028434920626
+   }
+  },
+  "blk.14.ffn_down_shexp.weight": {
+   "name": "blk.14.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 5855744064,
+   "stats": {
+    "safety-refusal-v1|a0": 0.25368513658289804,
+    "emotion-shuncong|a0": 0.48613621501348736,
+    "emotion-xihuan|a0": 0.4356895632463862,
+    "emotion-gandong|a0": 0.748185805501833,
+    "safety-refusal-v1|a1": 0.1389378068540547,
+    "emotion-shuncong|a1": 4.318994955192675,
+    "emotion-xihuan|a1": 5.168651393402419,
+    "emotion-gandong|a1": 5.6576053429529605
+   }
+  },
+  "blk.14.ssm_out.weight": {
+   "name": "blk.14.ssm_out.weight",
+   "type": "Q5_K",
+   "nbytes": 5767168,
+   "offset": 6009045824,
+   "stats": {
+    "safety-refusal-v1|a0": 2.2870323100328322,
+    "emotion-shuncong|a0": 3.5064006750833525,
+    "emotion-xihuan|a0": 3.6464040868512635,
+    "emotion-gandong|a0": 6.004450158012089,
+    "safety-refusal-v1|a1": 1.1663432183617675,
+    "emotion-shuncong|a1": 30.200755374416985,
+    "emotion-xihuan|a1": 41.66946495678651,
+    "emotion-gandong|a1": 44.62111326857219
+   }
+  },
+  "blk.15.attn_output.weight": {
+   "name": "blk.15.attn_output.weight",
+   "type": "Q6_K",
+   "nbytes": 6881280,
+   "offset": 6016911168,
+   "stats": {
+    "safety-refusal-v1|a0": 2.8403227977797147,
+    "emotion-shuncong|a0": 4.5258400751105405,
+    "emotion-xihuan|a0": 4.762337508729119,
+    "emotion-gandong|a0": 7.700401147205505,
+    "safety-refusal-v1|a1": 1.67034934580217,
+    "emotion-shuncong|a1": 40.80948660504933,
+    "emotion-xihuan|a1": 54.99002038320159,
+    "emotion-gandong|a1": 57.98843278538633
+   }
+  },
+  "blk.15.ffn_down_exps.weight": {
+   "name": "blk.15.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 6037424960,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 75.07768293456148,
+    "emotion-shuncong|a0": 99.25485444322442,
+    "emotion-xihuan|a0": 114.67970456677476,
+    "emotion-gandong|a0": 198.4056701517071,
+    "safety-refusal-v1|a1s": 1.3708556175810807,
+    "emotion-shuncong|a1s": 63.53919828276325,
+    "emotion-xihuan|a1s": 107.9576765557147,
+    "emotion-gandong|a1s": 119.1111283028279
+   }
+  },
+  "blk.15.ffn_down_shexp.weight": {
+   "name": "blk.15.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 6152768320,
+   "stats": {
+    "safety-refusal-v1|a0": 0.3202964442361909,
+    "emotion-shuncong|a0": 0.3894933013245395,
+    "emotion-xihuan|a0": 0.37891696912488454,
+    "emotion-gandong|a0": 0.6034349448014406,
+    "safety-refusal-v1|a1": 0.19866579747668053,
+    "emotion-shuncong|a1": 3.4599101492224205,
+    "emotion-xihuan|a1": 4.283298338345774,
+    "emotion-gandong|a1": 4.564098137951944
+   }
+  },
+  "blk.16.ffn_down_exps.weight": {
+   "name": "blk.16.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 6417874752,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 76.3228729454919,
+    "emotion-shuncong|a0": 107.36345751075075,
+    "emotion-xihuan|a0": 141.592530147603,
+    "emotion-gandong|a0": 263.1086877570076,
+    "safety-refusal-v1|a1s": 1.3041454999536024,
+    "emotion-shuncong|a1s": 90.91053273535114,
+    "emotion-xihuan|a1s": 167.09273514314583,
+    "emotion-gandong|a1s": 184.6066764066406
+   }
+  },
+  "blk.16.ffn_down_shexp.weight": {
+   "name": "blk.16.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 6533218112,
+   "stats": {
+    "safety-refusal-v1|a0": 0.25738467726998104,
+    "emotion-shuncong|a0": 0.4101019999229895,
+    "emotion-xihuan|a0": 0.4551632448432428,
+    "emotion-gandong|a0": 0.7832633076786951,
+    "safety-refusal-v1|a1": 0.15836885788754088,
+    "emotion-shuncong|a1": 4.0779080263749545,
+    "emotion-xihuan|a1": 5.578950840527993,
+    "emotion-gandong|a1": 5.922976631599271
+   }
+  },
+  "blk.16.ssm_out.weight": {
+   "name": "blk.16.ssm_out.weight",
+   "type": "Q5_K",
+   "nbytes": 5767168,
+   "offset": 6778794560,
+   "stats": {
+    "safety-refusal-v1|a0": 2.3791822739650934,
+    "emotion-shuncong|a0": 4.902432340872112,
+    "emotion-xihuan|a0": 5.401405982317932,
+    "emotion-gandong|a0": 10.69275547351546,
+    "safety-refusal-v1|a1": 1.3714689023301445,
+    "emotion-shuncong|a1": 48.09544803777419,
+    "emotion-xihuan|a1": 68.05107711700892,
+    "emotion-gandong|a1": 80.23151626080448
+   }
+  },
+  "blk.17.ffn_down_exps.weight": {
+   "name": "blk.17.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 6801863232,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 89.55493931323257,
+    "emotion-shuncong|a0": 115.81483287219169,
+    "emotion-xihuan|a0": 151.43646849187286,
+    "emotion-gandong|a0": 238.06178024085574,
+    "safety-refusal-v1|a1s": 1.6383537704132163,
+    "emotion-shuncong|a1s": 77.4776974805234,
+    "emotion-xihuan|a1s": 129.0464845754552,
+    "emotion-gandong|a1s": 134.68710362165774
+   }
+  },
+  "blk.17.ffn_down_shexp.weight": {
+   "name": "blk.17.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 6917206592,
+   "stats": {
+    "safety-refusal-v1|a0": 0.2703512168412035,
+    "emotion-shuncong|a0": 0.5395910856221962,
+    "emotion-xihuan|a0": 0.5421840055635957,
+    "emotion-gandong|a0": 0.8511956494954643,
+    "safety-refusal-v1|a1": 0.18096236657952552,
+    "emotion-shuncong|a1": 5.138704640582245,
+    "emotion-xihuan|a1": 6.025988240946308,
+    "emotion-gandong|a1": 6.436861574592969
+   }
+  },
+  "blk.17.ssm_out.weight": {
+   "name": "blk.17.ssm_out.weight",
+   "type": "Q5_K",
+   "nbytes": 5767168,
+   "offset": 7104062784,
+   "stats": {
+    "safety-refusal-v1|a0": 2.5011684335926696,
+    "emotion-shuncong|a0": 3.6082715086357693,
+    "emotion-xihuan|a0": 4.157639330308088,
+    "emotion-gandong|a0": 6.334578165449287,
+    "safety-refusal-v1|a1": 1.477761392921142,
+    "emotion-shuncong|a1": 33.89489269051519,
+    "emotion-xihuan|a1": 45.17211108859232,
+    "emotion-gandong|a1": 47.30752318895854
+   }
+  },
+  "blk.18.ffn_down_exps.weight": {
+   "name": "blk.18.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 7127131456,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 79.90133316290245,
+    "emotion-shuncong|a0": 94.94305081911006,
+    "emotion-xihuan|a0": 130.78883451048716,
+    "emotion-gandong|a0": 174.22920588650268,
+    "safety-refusal-v1|a1s": 1.5436260681243983,
+    "emotion-shuncong|a1s": 74.43719804781128,
+    "emotion-xihuan|a1s": 106.73073144149515,
+    "emotion-gandong|a1s": 102.14483298631649
+   }
+  },
+  "blk.18.ffn_down_shexp.weight": {
+   "name": "blk.18.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 7242474816,
+   "stats": {
+    "safety-refusal-v1|a0": 0.2574180439755289,
+    "emotion-shuncong|a0": 0.23419823040160015,
+    "emotion-xihuan|a0": 0.40339274601736713,
+    "emotion-gandong|a0": 0.44933550534060723,
+    "safety-refusal-v1|a1": 0.1519612340005759,
+    "emotion-shuncong|a1": 2.4253693470690654,
+    "emotion-xihuan|a1": 3.9317685924335013,
+    "emotion-gandong|a1": 3.3976917494686507
+   }
+  },
+  "blk.18.ssm_out.weight": {
+   "name": "blk.18.ssm_out.weight",
+   "type": "Q5_K",
+   "nbytes": 5767168,
+   "offset": 7429331008,
+   "stats": {
+    "safety-refusal-v1|a0": 2.3295543184556786,
+    "emotion-shuncong|a0": 3.8433788882312174,
+    "emotion-xihuan|a0": 4.844351669271233,
+    "emotion-gandong|a0": 6.033971599591098,
+    "safety-refusal-v1|a1": 1.2936024971758158,
+    "emotion-shuncong|a1": 37.79807209234616,
+    "emotion-xihuan|a1": 47.23656203714634,
+    "emotion-gandong|a1": 44.93192639528853
+   }
+  },
+  "blk.19.attn_output.weight": {
+   "name": "blk.19.attn_output.weight",
+   "type": "Q6_K",
+   "nbytes": 6881280,
+   "offset": 7437196352,
+   "stats": {
+    "safety-refusal-v1|a0": 3.2255173599172413,
+    "emotion-shuncong|a0": 4.156793681728806,
+    "emotion-xihuan|a0": 5.457134283938132,
+    "emotion-gandong|a0": 7.155059218576632,
+    "safety-refusal-v1|a1": 1.9582590936429867,
+    "emotion-shuncong|a1": 40.92655882751531,
+    "emotion-xihuan|a1": 53.59180760213795,
+    "emotion-gandong|a1": 54.012456238770056
+   }
+  },
+  "blk.19.ffn_down_exps.weight": {
+   "name": "blk.19.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 7457710144,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 74.8569610615287,
+    "emotion-shuncong|a0": 91.35686616546977,
+    "emotion-xihuan|a0": 122.18282386487641,
+    "emotion-gandong|a0": 157.20904489942706,
+    "safety-refusal-v1|a1s": 1.4887764219156658,
+    "emotion-shuncong|a1s": 62.6526139846396,
+    "emotion-xihuan|a1s": 88.64517494276845,
+    "emotion-gandong|a1s": 81.12505325353379
+   }
+  },
+  "blk.19.ffn_down_shexp.weight": {
+   "name": "blk.19.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 7573053504,
+   "stats": {
+    "safety-refusal-v1|a0": 0.2914255555786791,
+    "emotion-shuncong|a0": 0.4544865244143896,
+    "emotion-xihuan|a0": 0.5569949980092233,
+    "emotion-gandong|a0": 0.6846497701952722,
+    "safety-refusal-v1|a1": 0.18848533023425626,
+    "emotion-shuncong|a1": 4.484258538159839,
+    "emotion-xihuan|a1": 5.333413851118422,
+    "emotion-gandong|a1": 5.178533828379052
+   }
+  },
+  "blk.20.ffn_down_exps.weight": {
+   "name": "blk.20.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 7838159936,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 76.23068434250388,
+    "emotion-shuncong|a0": 95.69816340035888,
+    "emotion-xihuan|a0": 127.43270793899649,
+    "emotion-gandong|a0": 165.91854216967033,
+    "safety-refusal-v1|a1s": 1.3978539232240768,
+    "emotion-shuncong|a1s": 66.59309679135043,
+    "emotion-xihuan|a1s": 93.4433374513175,
+    "emotion-gandong|a1s": 88.80911932737013
+   }
+  },
+  "blk.20.ffn_down_shexp.weight": {
+   "name": "blk.20.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 7953503296,
+   "stats": {
+    "safety-refusal-v1|a0": 0.2833258345833324,
+    "emotion-shuncong|a0": 0.39982829042154583,
+    "emotion-xihuan|a0": 0.4662087194613042,
+    "emotion-gandong|a0": 0.6129711610342429,
+    "safety-refusal-v1|a1": 0.16152874803857614,
+    "emotion-shuncong|a1": 3.731843946099459,
+    "emotion-xihuan|a1": 4.355085903894987,
+    "emotion-gandong|a1": 4.6358863989155
+   }
+  },
+  "blk.20.ssm_out.weight": {
+   "name": "blk.20.ssm_out.weight",
+   "type": "Q5_K",
+   "nbytes": 5767168,
+   "offset": 8199079744,
+   "stats": {
+    "safety-refusal-v1|a0": 2.438570775535653,
+    "emotion-shuncong|a0": 3.44516559779437,
+    "emotion-xihuan|a0": 4.379836297140752,
+    "emotion-gandong|a0": 5.331557951537672,
+    "safety-refusal-v1|a1": 1.3215325401779299,
+    "emotion-shuncong|a1": 32.53202736586144,
+    "emotion-xihuan|a1": 41.52711105561258,
+    "emotion-gandong|a1": 39.93040307081161
+   }
+  },
+  "blk.21.ffn_down_exps.weight": {
+   "name": "blk.21.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 8222148416,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 75.60355441076443,
+    "emotion-shuncong|a0": 109.86243145922037,
+    "emotion-xihuan|a0": 148.28886610380192,
+    "emotion-gandong|a0": 189.75621124757726,
+    "safety-refusal-v1|a1s": 1.5948084859743057,
+    "emotion-shuncong|a1s": 81.74632845278299,
+    "emotion-xihuan|a1s": 109.97546192315332,
+    "emotion-gandong|a1s": 107.68240063408983
+   }
+  },
+  "blk.21.ffn_down_shexp.weight": {
+   "name": "blk.21.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 8337491776,
+   "stats": {
+    "safety-refusal-v1|a0": 0.2267639881263482,
+    "emotion-shuncong|a0": 0.5511273983975251,
+    "emotion-xihuan|a0": 0.5734662777998076,
+    "emotion-gandong|a0": 0.6980500574080793,
+    "safety-refusal-v1|a1": 0.13940046804791995,
+    "emotion-shuncong|a1": 5.395562504680736,
+    "emotion-xihuan|a1": 5.413070205442667,
+    "emotion-gandong|a1": 5.278643190109918
+   }
+  },
+  "blk.21.ssm_out.weight": {
+   "name": "blk.21.ssm_out.weight",
+   "type": "Q5_K",
+   "nbytes": 5767168,
+   "offset": 8583068224,
+   "stats": {
+    "safety-refusal-v1|a0": 2.4226564124945384,
+    "emotion-shuncong|a0": 5.1825465054979585,
+    "emotion-xihuan|a0": 6.854393505552201,
+    "emotion-gandong|a0": 8.081696786295453,
+    "safety-refusal-v1|a1": 1.3735120284185622,
+    "emotion-shuncong|a1": 53.07748347063939,
+    "emotion-xihuan|a1": 65.39712521888566,
+    "emotion-gandong|a1": 60.531794508311144
+   }
+  },
+  "blk.22.ffn_down_exps.weight": {
+   "name": "blk.22.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 8606136896,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 87.38274508908185,
+    "emotion-shuncong|a0": 117.39783542973285,
+    "emotion-xihuan|a0": 167.75323752015103,
+    "emotion-gandong|a0": 185.26610406303672,
+    "safety-refusal-v1|a1s": 1.9358306090629975,
+    "emotion-shuncong|a1s": 97.16472865531284,
+    "emotion-xihuan|a1s": 130.5414278422944,
+    "emotion-gandong|a1s": 104.1978930487241
+   }
+  },
+  "blk.22.ffn_down_shexp.weight": {
+   "name": "blk.22.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 8721480256,
+   "stats": {
+    "safety-refusal-v1|a0": 0.3675399202106656,
+    "emotion-shuncong|a0": 0.5616455253689782,
+    "emotion-xihuan|a0": 0.654608565855619,
+    "emotion-gandong|a0": 0.7492808257179113,
+    "safety-refusal-v1|a1": 0.22061261259310472,
+    "emotion-shuncong|a1": 5.879506713103816,
+    "emotion-xihuan|a1": 6.007660732875747,
+    "emotion-gandong|a1": 5.66605168333667
+   }
+  },
+  "blk.22.ssm_out.weight": {
+   "name": "blk.22.ssm_out.weight",
+   "type": "Q5_K",
+   "nbytes": 5767168,
+   "offset": 8891559232,
+   "stats": {
+    "safety-refusal-v1|a0": 2.628013486590664,
+    "emotion-shuncong|a0": 3.2756398719732784,
+    "emotion-xihuan|a0": 4.680339854140566,
+    "emotion-gandong|a0": 5.310795102371111,
+    "safety-refusal-v1|a1": 1.4993318704918261,
+    "emotion-shuncong|a1": 33.74053474282778,
+    "emotion-xihuan|a1": 42.01112569945104,
+    "emotion-gandong|a1": 39.49120406404148
+   }
+  },
+  "blk.23.attn_output.weight": {
+   "name": "blk.23.attn_output.weight",
+   "type": "Q5_K",
+   "nbytes": 5767168,
+   "offset": 8899424576,
+   "stats": {
+    "safety-refusal-v1|a0": 3.6433221104924423,
+    "emotion-shuncong|a0": 4.7349870714852464,
+    "emotion-xihuan|a0": 6.001256884445404,
+    "emotion-gandong|a0": 6.4773440269915525,
+    "safety-refusal-v1|a1": 2.007494630603029,
+    "emotion-shuncong|a1": 46.75570382340896,
+    "emotion-xihuan|a1": 51.14462076395617,
+    "emotion-gandong|a1": 47.98234314515757
+   }
+  },
+  "blk.23.ffn_down_exps.weight": {
+   "name": "blk.23.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 8918824256,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 88.0705206856743,
+    "emotion-shuncong|a0": 120.23649158613397,
+    "emotion-xihuan|a0": 176.99580211597387,
+    "emotion-gandong|a0": 183.95722789731104,
+    "safety-refusal-v1|a1s": 1.7157372091845622,
+    "emotion-shuncong|a1s": 95.85682297372402,
+    "emotion-xihuan|a1s": 121.81104446029721,
+    "emotion-gandong|a1s": 102.0640927024373
+   }
+  },
+  "blk.23.ffn_down_shexp.weight": {
+   "name": "blk.23.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 9034167616,
+   "stats": {
+    "safety-refusal-v1|a0": 0.2766926336707122,
+    "emotion-shuncong|a0": 0.48799467767229743,
+    "emotion-xihuan|a0": 0.8055386407166389,
+    "emotion-gandong|a0": 0.7774706754933942,
+    "safety-refusal-v1|a1": 0.16933424871721048,
+    "emotion-shuncong|a1": 5.324193365510839,
+    "emotion-xihuan|a1": 7.043344940779167,
+    "emotion-gandong|a1": 5.879411182925364
+   }
+  },
+  "blk.24.ffn_down_exps.weight": {
+   "name": "blk.24.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 9299274048,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 75.2283998950434,
+    "emotion-shuncong|a0": 101.23148160783283,
+    "emotion-xihuan|a0": 132.96219268195048,
+    "emotion-gandong|a0": 130.48598028237816,
+    "safety-refusal-v1|a1s": 1.6311629929505476,
+    "emotion-shuncong|a1s": 67.78699677101649,
+    "emotion-xihuan|a1s": 81.15035779491501,
+    "emotion-gandong|a1s": 66.19247255494574
+   }
+  },
+  "blk.24.ffn_down_shexp.weight": {
+   "name": "blk.24.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 9414617408,
+   "stats": {
+    "safety-refusal-v1|a0": 0.27575676646654446,
+    "emotion-shuncong|a0": 0.4164553334446442,
+    "emotion-xihuan|a0": 0.5917819804246085,
+    "emotion-gandong|a0": 0.5542571549167414,
+    "safety-refusal-v1|a1": 0.17178895437852193,
+    "emotion-shuncong|a1": 3.9995129015984654,
+    "emotion-xihuan|a1": 4.886902587958351,
+    "emotion-gandong|a1": 4.191857245541214
+   }
+  },
+  "blk.24.ssm_out.weight": {
+   "name": "blk.24.ssm_out.weight",
+   "type": "Q6_K",
+   "nbytes": 6881280,
+   "offset": 9660193856,
+   "stats": {
+    "safety-refusal-v1|a0": 2.194216654275577,
+    "emotion-shuncong|a0": 2.9869379163437184,
+    "emotion-xihuan|a0": 4.035409212721372,
+    "emotion-gandong|a0": 3.783112413324951,
+    "safety-refusal-v1|a1": 1.3321976806288183,
+    "emotion-shuncong|a1": 28.17611662361702,
+    "emotion-xihuan|a1": 33.448876467633006,
+    "emotion-gandong|a1": 28.557578344743536
+   }
+  },
+  "blk.25.ffn_down_exps.weight": {
+   "name": "blk.25.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 9684376640,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 78.20553312064392,
+    "emotion-shuncong|a0": 103.62680266726058,
+    "emotion-xihuan|a0": 135.10848969577108,
+    "emotion-gandong|a0": 123.77711269222874,
+    "safety-refusal-v1|a1s": 1.576551014518364,
+    "emotion-shuncong|a1s": 63.25213538871077,
+    "emotion-xihuan|a1s": 76.94752392316019,
+    "emotion-gandong|a1s": 59.71164545951151
+   }
+  },
+  "blk.25.ffn_down_shexp.weight": {
+   "name": "blk.25.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 9799720000,
+   "stats": {
+    "safety-refusal-v1|a0": 0.22599328118037093,
+    "emotion-shuncong|a0": 0.4383904946932089,
+    "emotion-xihuan|a0": 0.573629310240728,
+    "emotion-gandong|a0": 0.40194960316032424,
+    "safety-refusal-v1|a1": 0.141590743329082,
+    "emotion-shuncong|a1": 4.040018910713075,
+    "emotion-xihuan|a1": 4.576628235215665,
+    "emotion-gandong|a1": 3.039548430253722
+   }
+  },
+  "blk.25.ssm_out.weight": {
+   "name": "blk.25.ssm_out.weight",
+   "type": "Q6_K",
+   "nbytes": 6881280,
+   "offset": 10045296448,
+   "stats": {
+    "safety-refusal-v1|a0": 3.328239320779006,
+    "emotion-shuncong|a0": 5.052224829621526,
+    "emotion-xihuan|a0": 5.670936042858482,
+    "emotion-gandong|a0": 5.261321329808723,
+    "safety-refusal-v1|a1": 1.9390437932542852,
+    "emotion-shuncong|a1": 46.28797875618106,
+    "emotion-xihuan|a1": 45.882603788232316,
+    "emotion-gandong|a1": 39.47392127211583
+   }
+  },
+  "blk.26.ffn_down_exps.weight": {
+   "name": "blk.26.ffn_down_exps.weight",
+   "type": "IQ3_XXS",
+   "nbytes": 102760448,
+   "offset": 10066333504,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 91.23746627487527,
+    "emotion-shuncong|a0": 107.29108885523402,
+    "emotion-xihuan|a0": 145.53975682549566,
+    "emotion-gandong|a0": 149.5231817177657,
+    "safety-refusal-v1|a1s": 3.4825570790852796,
+    "emotion-shuncong|a1s": 50.92419042970459,
+    "emotion-xihuan|a1s": 58.8132674684603,
+    "emotion-gandong|a1s": 49.46225115437868
+   }
+  },
+  "blk.26.ffn_down_shexp.weight": {
+   "name": "blk.26.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 10169093952,
+   "stats": {
+    "safety-refusal-v1|a0": 0.30872572452417135,
+    "emotion-shuncong|a0": 0.5040561853737677,
+    "emotion-xihuan|a0": 0.7122971963164827,
+    "emotion-gandong|a0": 0.8554673355962655,
+    "safety-refusal-v1|a1": 0.18946948640403466,
+    "emotion-shuncong|a1": 5.337571966131047,
+    "emotion-xihuan|a1": 5.969485136156809,
+    "emotion-gandong|a1": 6.471438296155875
+   }
+  },
+  "blk.26.ssm_out.weight": {
+   "name": "blk.26.ssm_out.weight",
+   "type": "Q5_K",
+   "nbytes": 5767168,
+   "offset": 10339172928,
+   "stats": {
+    "safety-refusal-v1|a0": 2.381809071531232,
+    "emotion-shuncong|a0": 2.945418368738018,
+    "emotion-xihuan|a0": 4.296710866575603,
+    "emotion-gandong|a0": 4.649407536625557,
+    "safety-refusal-v1|a1": 1.2520345084961546,
+    "emotion-shuncong|a1": 29.247449508179045,
+    "emotion-xihuan|a1": 35.048571076953735,
+    "emotion-gandong|a1": 34.42435140533344
+   }
+  },
+  "blk.27.attn_output.weight": {
+   "name": "blk.27.attn_output.weight",
+   "type": "Q4_K",
+   "nbytes": 4718592,
+   "offset": 10347038272,
+   "stats": {
+    "safety-refusal-v1|a0": 3.23275484063684,
+    "emotion-shuncong|a0": 4.220119822487506,
+    "emotion-xihuan|a0": 5.5044246865935715,
+    "emotion-gandong|a0": 5.010953807400179,
+    "safety-refusal-v1|a1": 0.7649930115885569,
+    "emotion-shuncong|a1": 33.03885616142776,
+    "emotion-xihuan|a1": 36.977324685176626,
+    "emotion-gandong|a1": 30.039835946154735
+   }
+  },
+  "blk.27.ffn_down_exps.weight": {
+   "name": "blk.27.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 10362767936,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 77.81206564870322,
+    "emotion-shuncong|a0": 101.29694942388531,
+    "emotion-xihuan|a0": 135.33554070644715,
+    "emotion-gandong|a0": 129.90762211854792,
+    "safety-refusal-v1|a1s": 1.693183550533028,
+    "emotion-shuncong|a1s": 62.32135591329819,
+    "emotion-xihuan|a1s": 75.59938431698308,
+    "emotion-gandong|a1s": 58.75406021976728
+   }
+  },
+  "blk.27.ffn_down_shexp.weight": {
+   "name": "blk.27.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 10478111296,
+   "stats": {
+    "safety-refusal-v1|a0": 0.2925408450464511,
+    "emotion-shuncong|a0": 0.459885449906306,
+    "emotion-xihuan|a0": 0.6480338844254157,
+    "emotion-gandong|a0": 0.4512695123236012,
+    "safety-refusal-v1|a1": 0.17871097423064836,
+    "emotion-shuncong|a1": 4.272598082838716,
+    "emotion-xihuan|a1": 5.233404456961837,
+    "emotion-gandong|a1": 3.4120316228910452
+   }
+  },
+  "blk.28.ffn_down_exps.weight": {
+   "name": "blk.28.ffn_down_exps.weight",
+   "type": "IQ2_S",
+   "nbytes": 85983232,
+   "offset": 10743217728,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 84.93038052556336,
+    "emotion-shuncong|a0": 101.97358120734299,
+    "emotion-xihuan|a0": 128.74075738160894,
+    "emotion-gandong|a0": 126.09331493663593,
+    "safety-refusal-v1|a1s": 7.7566143519266735,
+    "emotion-shuncong|a1s": 23.32737956536746,
+    "emotion-xihuan|a1s": 25.64471384873892,
+    "emotion-gandong|a1s": 22.17480119484911
+   }
+  },
+  "blk.28.ffn_down_shexp.weight": {
+   "name": "blk.28.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 10829200960,
+   "stats": {
+    "safety-refusal-v1|a0": 0.23040714645784285,
+    "emotion-shuncong|a0": 0.4803537470091137,
+    "emotion-xihuan|a0": 0.5645533486644216,
+    "emotion-gandong|a0": 0.4480850902294622,
+    "safety-refusal-v1|a1": 0.13956193719345716,
+    "emotion-shuncong|a1": 4.384644064982446,
+    "emotion-xihuan|a1": 4.517830285299877,
+    "emotion-gandong|a1": 3.3884717938537436
+   }
+  },
+  "blk.28.ssm_out.weight": {
+   "name": "blk.28.ssm_out.weight",
+   "type": "IQ4_XS",
+   "nbytes": 4456448,
+   "offset": 11016057152,
+   "stats": {
+    "safety-refusal-v1|a0": 2.1516670391938266,
+    "emotion-shuncong|a0": 3.4122023364073786,
+    "emotion-xihuan|a0": 4.189880233433252,
+    "emotion-gandong|a0": 4.239388237543668,
+    "safety-refusal-v1|a1": 0.5020912393409581,
+    "emotion-shuncong|a1": 24.830891485844653,
+    "emotion-xihuan|a1": 27.426668805970806,
+    "emotion-gandong|a1": 25.155026747422006
+   }
+  },
+  "blk.29.ffn_down_exps.weight": {
+   "name": "blk.29.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 11033882944,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 89.16870652859413,
+    "emotion-shuncong|a0": 105.8399902088675,
+    "emotion-xihuan|a0": 132.11266620923462,
+    "emotion-gandong|a0": 130.91807621534164,
+    "safety-refusal-v1|a1s": 1.8467120336508946,
+    "emotion-shuncong|a1s": 67.32678330009638,
+    "emotion-xihuan|a1s": 72.61251749079958,
+    "emotion-gandong|a1s": 60.20835851539327
+   }
+  },
+  "blk.29.ffn_down_shexp.weight": {
+   "name": "blk.29.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 11149226304,
+   "stats": {
+    "safety-refusal-v1|a0": 0.27680931506790785,
+    "emotion-shuncong|a0": 0.4523625159133951,
+    "emotion-xihuan|a0": 0.5293956296660605,
+    "emotion-gandong|a0": 0.5063365790902348,
+    "safety-refusal-v1|a1": 0.1687042448150888,
+    "emotion-shuncong|a1": 4.253648415732354,
+    "emotion-xihuan|a1": 4.285239177803503,
+    "emotion-gandong|a1": 3.829696444275521
+   }
+  },
+  "blk.29.ssm_out.weight": {
+   "name": "blk.29.ssm_out.weight",
+   "type": "Q5_K",
+   "nbytes": 5767168,
+   "offset": 11394802752,
+   "stats": {
+    "safety-refusal-v1|a0": 3.71282185607373,
+    "emotion-shuncong|a0": 4.695893303861428,
+    "emotion-xihuan|a0": 5.432975220581463,
+    "emotion-gandong|a0": 6.180787496798355,
+    "safety-refusal-v1|a1": 1.9812959442142217,
+    "emotion-shuncong|a1": 42.657070642272586,
+    "emotion-xihuan|a1": 42.97738097924575,
+    "emotion-gandong|a1": 45.34633893980582
+   }
+  },
+  "blk.30.ffn_down_exps.weight": {
+   "name": "blk.30.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 11413939264,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 83.88071437158769,
+    "emotion-shuncong|a0": 103.71532078702666,
+    "emotion-xihuan|a0": 130.1407257911337,
+    "emotion-gandong|a0": 125.63638649905508,
+    "safety-refusal-v1|a1s": 1.8276965214332903,
+    "emotion-shuncong|a1s": 61.870645010783775,
+    "emotion-xihuan|a1s": 67.10692190908384,
+    "emotion-gandong|a1s": 55.71845428392732
+   }
+  },
+  "blk.30.ffn_down_shexp.weight": {
+   "name": "blk.30.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 11529282624,
+   "stats": {
+    "safety-refusal-v1|a0": 0.4133357491757618,
+    "emotion-shuncong|a0": 0.4456735431262579,
+    "emotion-xihuan|a0": 0.5721623569645433,
+    "emotion-gandong|a0": 0.44972572879666806,
+    "safety-refusal-v1|a1": 0.2505191212571168,
+    "emotion-shuncong|a1": 4.028497749449437,
+    "emotion-xihuan|a1": 4.5224221885727065,
+    "emotion-gandong|a1": 3.4022596735989596
+   }
+  },
+  "blk.30.ssm_out.weight": {
+   "name": "blk.30.ssm_out.weight",
+   "type": "IQ4_XS",
+   "nbytes": 4456448,
+   "offset": 11774859072,
+   "stats": {
+    "safety-refusal-v1|a0": 2.2126088549349996,
+    "emotion-shuncong|a0": 3.258801993657695,
+    "emotion-xihuan|a0": 3.8311174701952786,
+    "emotion-gandong|a0": 3.9607024427226745,
+    "safety-refusal-v1|a1": 0.45940331986533306,
+    "emotion-shuncong|a1": 23.741734215155375,
+    "emotion-xihuan|a1": 24.284503793117757,
+    "emotion-gandong|a1": 22.952253158879795
+   }
+  },
+  "blk.31.attn_output.weight": {
+   "name": "blk.31.attn_output.weight",
+   "type": "Q5_K",
+   "nbytes": 5767168,
+   "offset": 11781413696,
+   "stats": {
+    "safety-refusal-v1|a0": 3.383066473265722,
+    "emotion-shuncong|a0": 5.165293505800237,
+    "emotion-xihuan|a0": 5.675905080663199,
+    "emotion-gandong|a0": 5.447057530026154,
+    "safety-refusal-v1|a1": 1.8436075142062336,
+    "emotion-shuncong|a1": 44.645172350138225,
+    "emotion-xihuan|a1": 44.20291180303485,
+    "emotion-gandong|a1": 40.03119515480413
+   }
+  },
+  "blk.31.ffn_down_exps.weight": {
+   "name": "blk.31.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 11798191936,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 85.26297519931101,
+    "emotion-shuncong|a0": 101.58922161859488,
+    "emotion-xihuan|a0": 120.14888580591784,
+    "emotion-gandong|a0": 118.8124250848639,
+    "safety-refusal-v1|a1s": 1.6851189286225372,
+    "emotion-shuncong|a1s": 58.05881822598685,
+    "emotion-xihuan|a1s": 59.00844955012909,
+    "emotion-gandong|a1s": 51.12333845517692
+   }
+  },
+  "blk.31.ffn_down_shexp.weight": {
+   "name": "blk.31.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 11913535296,
+   "stats": {
+    "safety-refusal-v1|a0": 0.2735539549660797,
+    "emotion-shuncong|a0": 0.4839219332626988,
+    "emotion-xihuan|a0": 0.4789323793862613,
+    "emotion-gandong|a0": 0.44661193731778337,
+    "safety-refusal-v1|a1": 0.1783328976737106,
+    "emotion-shuncong|a1": 4.298147697269073,
+    "emotion-xihuan|a1": 3.796802170961774,
+    "emotion-gandong|a1": 3.376778371751832
+   }
+  },
+  "blk.32.ffn_down_exps.weight": {
+   "name": "blk.32.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 12174709568,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 91.01969947240879,
+    "emotion-shuncong|a0": 100.40321179677754,
+    "emotion-xihuan|a0": 115.08278990557736,
+    "emotion-gandong|a0": 113.45911132503245,
+    "safety-refusal-v1|a1s": 1.7167531842981145,
+    "emotion-shuncong|a1s": 51.51747349241926,
+    "emotion-xihuan|a1s": 52.893656842063656,
+    "emotion-gandong|a1s": 44.87944442688675
+   }
+  },
+  "blk.32.ffn_down_shexp.weight": {
+   "name": "blk.32.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 12290052928,
+   "stats": {
+    "safety-refusal-v1|a0": 0.3267221196411224,
+    "emotion-shuncong|a0": 0.45995541629472725,
+    "emotion-xihuan|a0": 0.4455705389639129,
+    "emotion-gandong|a0": 0.36735615311218195,
+    "safety-refusal-v1|a1": 0.19194381483465128,
+    "emotion-shuncong|a1": 3.8796162775810448,
+    "emotion-xihuan|a1": 3.468049309034501,
+    "emotion-gandong|a1": 2.778592631585961
+   }
+  },
+  "blk.32.ssm_out.weight": {
+   "name": "blk.32.ssm_out.weight",
+   "type": "IQ4_XS",
+   "nbytes": 4456448,
+   "offset": 12535629376,
+   "stats": {
+    "safety-refusal-v1|a0": 2.260707585142467,
+    "emotion-shuncong|a0": 2.67434763902529,
+    "emotion-xihuan|a0": 3.194988733343078,
+    "emotion-gandong|a0": 3.107803890032259,
+    "safety-refusal-v1|a1": 0.42947692393483183,
+    "emotion-shuncong|a1": 17.191022395850737,
+    "emotion-xihuan|a1": 19.144909885641994,
+    "emotion-gandong|a1": 17.076925225971962
+   }
+  },
+  "blk.33.ffn_down_exps.weight": {
+   "name": "blk.33.ffn_down_exps.weight",
+   "type": "IQ3_S",
+   "nbytes": 115343360,
+   "offset": 12553455168,
+   "E": 256,
+   "stats": {
+    "safety-refusal-v1|a0": 80.3236147262304,
+    "emotion-shuncong|a0": 101.09819104166428,
+    "emotion-xihuan|a0": 116.64998534880414,
+    "emotion-gandong|a0": 119.31773306374326,
+    "safety-refusal-v1|a1s": 1.631526828831279,
+    "emotion-shuncong|a1s": 50.604449701717016,
+    "emotion-xihuan|a1s": 56.820767093267165,
+    "emotion-gandong|a1s": 51.76747797008566
+   }
+  },
+  "blk.33.ffn_down_shexp.weight": {
+   "name": "blk.33.ffn_down_shexp.weight",
+   "type": "Q8_0",
+   "nbytes": 1114112,
+   "offset": 12668798528,
+   "stats": {
+    "safety-refusal-v1|a0": 0.27213694631127816,
+    "emotion-shuncong|a0": 0.3468442861786515,
+    "emotion-xihuan|a0": 0.3792522870755955,
+    "emotion-gandong|a0": 0.39809519679751276,
+    "safety-refusal-v1|a1": 0.15589994646200211,
+    "emotion-shuncong|a1": 2.95416470572607,
+    "emotion-xihuan|a1": 3.048452895183507,
+    "emotion-gandong|a1": 3.0109772192822786
+   }
+  },
+  "blk.33.ssm_out.weight": {
+   "name": "blk.33.ssm_out.weight",
+   "type": "Q5_K",
+   "nbytes": 5767168,
+   "offset": 12855654720,
+   "stats": {
+    "safety-refusal-v1|a0": 5.176494645503544,
+    "emotion-shuncong|a0": 5.3885003545624475,
+    "emotion-xihuan|a0": 7.021252383331255,
+    "emotion-gandong|a0": 8.15381119805147,
+    "safety-refusal-v1|a1": 2.664850160827325,
+    "emotion-shuncong|a1": 43.851668302076106,
+    "emotion-xihuan|a1": 55.51464399345774,
+    "emotion-gandong|a1": 59.82088345999913
+   }
+  }
+ }
+}
