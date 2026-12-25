@@ -1,0 +1,24 @@
+{
+  "schema": "param-layer-state/1",
+  "updated": "2026-12-25",
+  "trunk": {
+    "file": "workspace:uncensored/Strata-data/models/qwen4-35b-a3b/trunk40-GSQ-RCO-IQ3_XXS-abliterated.gguf",
+    "applied": ["safety-refusal-v1"],
+    "formula": "W' = W0 + Σ_k s_k·α_k·v_k(v_kᵀW0) · one pass · 78 writers L8–33",
+    "backup": "workspace:uncensored/llama-chain/requant-backup/",
+    "restore": "python llama-chain/requant_writers.py restore --backup llama-chain/requant-backup"
+  },
+  "pending": ["emotion-shuncong", "emotion-xihuan", "emotion-gandong"],
+  "history": [
+    {
+      "date": "2026-12-22",
+      "change": "safety-refusal-v1 applied · α1.75 · s−1 · 78 writers L8–33 · requant #10",
+      "record": "ccbp:L3/uncensored/F-推理现场/2026-12-22_strata-direction-requant/"
+    },
+    {
+      "date": "2026-12-25",
+      "change": "registry/STATE 建（entries: 1 applied + 3 candidate）· 未动 trunk",
+      "record": "param-layer/merge-plan.md"
+    }
+  ]
+}
