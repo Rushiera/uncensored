@@ -38,6 +38,7 @@ W' = W0 + Σ_k s_k·α_k·v_k(v_kᵀW0)        # s=−1 压制；s=+1 放大 · 
 | `tools/mk_fc_src.py` · `fc_src_run.py` | 来源概念分表 forced-choice（面 1）· random2/3 扩展 |
 | `tools/fc_tag_run.py` | 通用 forced-choice 跑测：`<dir>@<scale>` 剂量 / `u2_<C>` / `randomN` |
 | `tools/mk_random_dirs.py` | random2 / random3 方向（n=3 分布） |
+| `ui/param-layer-panel.js` · `ui/strata_paramlayer_patch.py` | Strata About 页「情绪方向 · 参数层」面板（2026-12-25 界面先行：4 条各一个参数值 · 0 = 不改 · 范围 −1.00~1.00 可超 · 本地草稿）· 安装脚本（写 serve/web 三件）· 详情 `ui/README.md` |
 
 ## 采集底座
 
@@ -60,5 +61,7 @@ W' = W0 + Σ_k s_k·α_k·v_k(v_kᵀW0)        # s=−1 压制；s=+1 放大 · 
   - 面 4 L2 子集面：未做
 - **应用（2026-12-25 13:21）**：4 条合并 → requant → iq_pack → 18080 loaded（engine 0.1.89→0.1.94）→ 3 探针 200
   - realized（78）：safety 0.634 · 顺 2.699 · 喜 2.816 · 感 2.462（离 2.75/0.75 的偏差 = cross term + 低比特 exps）
-- 未做：merge 后行为读出 · KL/能力基准 · 面 4 L2 子集面
+- **merge 后行为读出（2026-12-25 · todo #13 · `conditional`）**：merged 底座（shard1 copy + trunk40 78 writer）→ fc4 ΔΔ 顺 −0.535 / 喜 −0.207 / 感 −0.062（排序 感<喜<顺<平）· fcs own−次低 顺 −2.85→−4.09 · 感 −1.11→−1.21 · 喜欢无 · PPL 矩阵 ΔRatio 顺 +0.018 / 喜 +0.094 / 感 −0.008（未复现 LoRA 负向）→ F `2026-12-25_merged-behavior-readout`
+- 未做：KL/能力基准 · 面 4 L2 子集面 · PPL 矩阵差异归因（todo #16）· UI apply 链接线（todo #17）
+- UI（2026-12-25 界面先行）：Strata About 页「情绪方向 · 参数层」卡片 — 4 条各**一个参数值**（0 = 不改 · 范围 −1.00~1.00 可超 · 当前 applied = ±1.00）+ 本地草稿；apply 未接线 → todo #17
 - 详细判定 → `ccbp:L3/uncensored/F-推理现场/2026-12-25_*`（pilot / l1fc / source-split / observation-v2-rest / L1b-multichar-fc / emotion-merge-requant）
