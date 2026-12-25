@@ -94,19 +94,20 @@ def block_range(e):
     raise ValueError("layer_sel?")
 
 
-def default_ids():
-    reg = json.loads(REG.read_text(encoding="utf-8"))
+def default_ids(reg_path=None):
+    reg = json.loads((Path(reg_path) if reg_path else REG).read_text(encoding="utf-8"))
     return [e["id"] for e in reg["entries"] if e.get("status") in ("applied", "selected")]
 
 
-def load_terms(ids):
-    reg = json.loads(REG.read_text(encoding="utf-8"))
+def load_terms(ids, reg_path=None):
+    reg_path = Path(reg_path) if reg_path else REG
+    reg = json.loads(reg_path.read_text(encoding="utf-8"))
     by = {e["id"]: e for e in reg["entries"]}
     terms = {}
     info = []
     for eid in ids:
         e = by[eid]
-        vf = (REG.parent / e["vector"]["file"]).resolve()
+        vf = (reg_path.parent / e["vector"]["file"]).resolve()
         z = np.load(vf)
         d = z[e["vector"]["key"]].astype(np.float32)
         lo, hi = block_range(e)
@@ -119,11 +120,11 @@ def load_terms(ids):
     return terms, info
 
 
-def apply(ids, workers=4):
+def apply(ids, workers=4, reg_path=None):
     t_all = time.time()
     log("merge apply start", time.strftime("%H:%M:%S"), "entries", ids)
     fn = load_quantizer()
-    terms, info = load_terms(ids)
+    terms, info = load_terms(ids, reg_path)
     for eid, w, lo, hi in info:
         log(f"  entry {eid}: w={w:+.2f} blocks {lo}-{hi}")
     r = GGUFReader(str(TRUNK), mode="r")
@@ -228,8 +229,8 @@ def apply(ids, workers=4):
     log("merge apply done in %.1fs" % (time.time() - t_all))
 
 
-def plan(ids):
-    terms, info = load_terms(ids)
+def plan(ids, reg_path=None):
+    terms, info = load_terms(ids, reg_path)
     for eid, w, lo, hi in info:
         print(f"entry {eid}: w={w:+.2f} blocks {lo}-{hi}")
     print("blocks with terms:", len(terms), "per-block terms:", {L: len(v) for L, v in sorted(terms.items())})
@@ -248,12 +249,13 @@ def main():
     ap.add_argument("mode", choices=["plan", "apply", "status"])
     ap.add_argument("--entries", default="")
     ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--registry", default=str(REG))
     a = ap.parse_args()
-    ids = [x for x in a.entries.split(",") if x] or default_ids()
+    ids = [x for x in a.entries.split(",") if x] or default_ids(a.registry)
     if a.mode == "plan":
-        plan(ids)
+        plan(ids, a.registry)
     elif a.mode == "apply":
-        apply(ids, a.workers)
+        apply(ids, a.workers, a.registry)
     else:
         status()
 

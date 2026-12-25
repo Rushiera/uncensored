@@ -7,5 +7,7 @@ llama-chain/src/
 llama-chain/pylibs/
 llama-chain/data/
 llama-chain/requant-backup/
+llama-chain/requant-prevstate/
 llama-chain/models/
+param-layer/apply-status.json
 __pycache__/

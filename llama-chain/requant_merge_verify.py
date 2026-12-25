@@ -26,10 +26,14 @@ CH = 32
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--registry", default=str(rm.REG))
+    a = ap.parse_args()
     man = json.loads(MANIFEST.read_text(encoding="utf-8"))
     tensors = man["tensors"]
     ids = man["entries"]
-    terms, _ = rm.load_terms(ids)
+    terms, _ = rm.load_terms(ids, a.registry)
 
     r = GGUFReader(str(TRUNK), mode="r")
     ws = rm.writers_of(r)
