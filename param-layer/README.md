@@ -63,6 +63,6 @@ W' = W0 + Σ_k s_k·α_k·v_k(v_kᵀW0)        # s=−1 压制；s=+1 放大 · 
   - realized（78）：safety 0.634 · 顺 2.699 · 喜 2.816 · 感 2.462（离 2.75/0.75 的偏差 = cross term + 低比特 exps）
 - **merge 后行为读出（2026-12-25 · todo #13 · `conditional`）**：merged 底座（shard1 copy + trunk40 78 writer）→ fc4 ΔΔ 顺 −0.535 / 喜 −0.207 / 感 −0.062（排序 感<喜<顺<平）· fcs own−次低 顺 −2.85→−4.09 · 感 −1.11→−1.21 · 喜欢无 · PPL 矩阵 ΔRatio 顺 +0.018 / 喜 +0.094 / 感 −0.008（未复现 LoRA 负向）→ F `2026-12-25_merged-behavior-readout`
 - 隐藏参数放大（todo #18 · `conditional`）：全层 0–39 5 段 LoRA（120 writer）→ 无自优先（ΔΔ 顺 −0.398 / 喜 +0.198 / 感 −0.099 · z −1.27 / +6.78 / −0.66）· 剂量 3.5 / 4 → 感动 超 random n=3（ΔΔ −0.570 / −1.036 · z −3.72 / −4.70，退化态：平静 Δ +0.55 / +2.20）· 喜欢 判无（z −0.30 / +0.23 / −0.38）· 8–33 random n=3 补测 → 顺从 −0.433 也 z −0.98 → F `2026-12-25_full-layer-dose-n3`
-- 未做：KL/能力基准 · 面 4 L2 子集面 · PPL 矩阵差异归因（todo #16）· UI apply 链接线（todo #17）
-- UI（2026-12-25 界面先行）：Strata About 页「情绪方向 · 参数层」卡片 — 4 条各**一个参数值**（0 = 不改 · 范围 −1.00~1.00 可超 · 当前 applied = ±1.00）+ 本地草稿；apply 未接线 → todo #17
+- 未做：KL/能力基准 · 面 4 L2 子集面 · PPL 矩阵差异归因（todo #16）
+- UI（2026-12-25 · **apply 链已接**）：Strata About 页「情绪方向 · 参数层」— 4 条各一个参数值（0 = 不改 · 范围 −1.00~1.00 可超）+ 本地草稿 + 「应用」→ POST /param-layer/apply → worker `tools/apply_worker.py`（快照 `llama-chain/requant-prevstate/` → restore → requant_merge `--registry` → verify → iq_pack → /unload + /load → 3 探针 → 落 registry/STATE；失败快照字节级回滚）→ GET /param-layer/status 轮询 · 实测：顺 1.00→0.50 realized 2.699→1.847 → 改回 2.699（trunk sha 回 `978753B0…`）· F `2026-12-25_panel-apply-chain`
 - 详细判定 → `ccbp:L3/uncensored/F-推理现场/2026-12-25_*`（pilot / l1fc / source-split / observation-v2-rest / L1b-multichar-fc / emotion-merge-requant）

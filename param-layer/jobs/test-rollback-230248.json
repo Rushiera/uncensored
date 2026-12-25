@@ -1,0 +1,10 @@
+{
+ "job_id": "test-rollback-230248",
+ "created": "2026-12-25 23:02:48",
+ "values": {
+  "safety-refusal-v1": -1.0,
+  "emotion-shuncong": 1.0,
+  "emotion-xihuan": 1.0,
+  "emotion-gandong": 1.0
+ }
+}

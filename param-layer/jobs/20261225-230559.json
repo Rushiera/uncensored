@@ -1,0 +1,10 @@
+{
+ "job_id": "20261225-230559",
+ "created": "2026-12-25 23:05:59",
+ "values": {
+  "safety-refusal-v1": -1.0,
+  "emotion-shuncong": 0.5,
+  "emotion-xihuan": 1.0,
+  "emotion-gandong": 1.0
+ }
+}

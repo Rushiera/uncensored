@@ -1,0 +1,195 @@
+23:38:18 running prepare
+23:38:18 running prepare {"entries": ["safety-refusal-v1", "emotion-shuncong", "emotion-xihuan", "emotion-gandong"]}
+23:38:18 target entries: ['safety-refusal-v1', 'emotion-shuncong', 'emotion-xihuan', 'emotion-gandong']
+23:38:18 running snapshot
+23:38:24 running restore
+23:38:24 $ C:\Users\e-hen\AppData\Local\Strata\terminal\current\python\python.exe D:\Mau\WorkSpace\uncensored\llama-chain\requant_writers.py restore --backup D:\Mau\WorkSpace\uncensored\llama-chain\requant-backup
+23:38:28   rc=0 in 4.3s
+23:38:28 running merge {"progress": {"done": 0, "total": 78}}
+23:38:28 $ C:\Users\e-hen\AppData\Local\Strata\terminal\current\python\python.exe D:\Mau\WorkSpace\uncensored\llama-chain\requant_merge.py apply --entries safety-refusal-v1,emotion-shuncong,emotion-xihuan,emotion-gandong --registry D:\Mau\WorkSpace\uncensored\param-layer\registry.pending.json --workers 4
+23:39:28 running merge {"progress": {"done": 3, "total": 78}}
+23:40:08 running merge {"progress": {"done": 6, "total": 78}}
+23:40:58 running merge {"progress": {"done": 8, "total": 78}}
+23:41:03 running merge {"progress": {"done": 10, "total": 78}}
+23:41:38 running merge {"progress": {"done": 12, "total": 78}}
+23:42:08 running merge {"progress": {"done": 13, "total": 78}}
+23:42:13 running merge {"progress": {"done": 15, "total": 78}}
+23:42:48 running merge {"progress": {"done": 18, "total": 78}}
+23:43:23 running merge {"progress": {"done": 21, "total": 78}}
+23:43:28 running merge {"progress": {"done": 22, "total": 78}}
+23:44:08 running merge {"progress": {"done": 24, "total": 78}}
+23:44:43 running merge {"progress": {"done": 27, "total": 78}}
+23:45:23 running merge {"progress": {"done": 30, "total": 78}}
+23:46:03 running merge {"progress": {"done": 34, "total": 78}}
+23:46:43 running merge {"progress": {"done": 36, "total": 78}}
+23:47:23 running merge {"progress": {"done": 39, "total": 78}}
+23:48:08 running merge {"progress": {"done": 42, "total": 78}}
+23:48:43 running merge {"progress": {"done": 46, "total": 78}}
+23:49:23 running merge {"progress": {"done": 48, "total": 78}}
+23:49:58 running merge {"progress": {"done": 50, "total": 78}}
+23:50:03 running merge {"progress": {"done": 51, "total": 78}}
+23:50:38 running merge {"progress": {"done": 54, "total": 78}}
+23:51:23 running merge {"progress": {"done": 56, "total": 78}}
+23:51:28 running merge {"progress": {"done": 58, "total": 78}}
+23:52:03 running merge {"progress": {"done": 60, "total": 78}}
+23:52:23 running merge {"progress": {"done": 62, "total": 78}}
+23:52:28 running merge {"progress": {"done": 63, "total": 78}}
+23:53:03 running merge {"progress": {"done": 66, "total": 78}}
+23:53:43 running merge {"progress": {"done": 70, "total": 78}}
+23:54:23 running merge {"progress": {"done": 72, "total": 78}}
+23:54:58 running merge {"progress": {"done": 75, "total": 78}}
+23:55:44 running merge {"progress": {"done": 78, "total": 78}}
+23:55:44   merge rc=0 in 1035s
+23:55:44 running verify
+23:55:44 $ C:\Users\e-hen\AppData\Local\Strata\terminal\current\python\python.exe D:\Mau\WorkSpace\uncensored\llama-chain\requant_merge_verify.py --registry D:\Mau\WorkSpace\uncensored\param-layer\registry.pending.json
+00:04:01   rc=0 in 497.3s
+00:04:01 running verify {"realized": {"safety-refusal-v1": 0.6341, "emotion-shuncong": 2.6985, "emotion-xihuan": 2.8155, "emotion-gandong": 2.462}}
+00:04:01 running pack
+00:04:01 $ C:\Users\e-hen\AppData\Local\Strata\terminal\current\python\python.exe C:\Users\e-hen\AppData\Local\Strata\terminal\current\tools\iq_pack.py --gguf D:\Mau\WorkSpace\uncensored\Strata-data\models\qwen4-35b-a3b\trunk40-GSQ-RCO-IQ3_XXS-abliterated.gguf --out D:\Mau\WorkSpace\uncensored\Strata-data\packs\qwen4-35b-a3b-gsq-rco-iq3_xxs-abliterated --compat-bf16
+00:04:27   rc=0 in 25.8s
+00:04:27 running reload
+00:04:49   load: 200 {"status": "loaded"}
+00:04:49 running probe
+00:04:57   probe 1: HTTP 200
+00:05:04   probe 2: HTTP 200
+00:05:10   probe 3: HTTP 200
+00:05:10 running promote
+00:05:10 $ C:\Users\e-hen\AppData\Local\Strata\terminal\current\python\python.exe D:\Mau\WorkSpace\uncensored\param-layer\ui\strata_paramlayer_patch.py
+00:05:10   rc=0 in 0.1s
+00:05:10 done done {"progress": null, "result": {"entries": ["safety-refusal-v1", "emotion-shuncong", "emotion-xihuan", "emotion-gandong"], "probes": [{"n": 1, "status": 200}, {"n": 2, "status": 200}, {"n": 3, "status": 200}], "realized": {"safety-refusal-v1": 0.6341, "emotion-shuncong": 2.6985, "emotion-xihuan": 2.81
+own_exps.weight IQ3_S E=256 safety-refusal-v1:75.6 emotion-shuncong:109.9 emotion-xihuan:148.3 emotion-gandong:189.8 (40.7s)
+blk.21.ffn_down_shexp.weight Q8_0 shape=(2048, 512) (0.1s)
+blk.21.ssm_out.weight Q5_K shape=(2048, 4096) (0.9s)
+blk.22.ffn_down_exps.weight IQ3_S E=256 safety-refusal-v1:87.38 emotion-shuncong:117.4 emotion-xihuan:167.8 emotion-gandong:185.3 (36.7s)
+blk.22.ffn_down_shexp.weight Q8_0 shape=(2048, 512) (0.1s)
+blk.22.ssm_out.weight Q5_K shape=(2048, 4096) (1.1s)
+blk.23.attn_output.weight Q5_K shape=(2048, 4096) (0.8s)
+blk.23.ffn_down_exps.weight IQ3_S E=256 safety-refusal-v1:88.07 emotion-shuncong:120.2 emotion-xihuan:177 emotion-gandong:184 (39.1s)
+blk.23.ffn_down_shexp.weight Q8_0 shape=(2048, 512) (0.1s)
+blk.24.ffn_down_exps.weight IQ3_S E=256 safety-refusal-v1:75.23 emotion-shuncong:101.2 emotion-xihuan:133 emotion-gandong:130.5 (35.8s)
+blk.24.ffn_down_shexp.weight Q8_0 shape=(2048, 512) (0.1s)
+blk.24.ssm_out.weight Q6_K shape=(2048, 4096) (0.6s)
+blk.25.ffn_down_exps.weight IQ3_S E=256 safety-refusal-v1:78.21 emotion-shuncong:103.6 emotion-xihuan:135.1 emotion-gandong:123.8 (38.0s)
+blk.25.ffn_down_shexp.weight Q8_0 shape=(2048, 512) (0.1s)
+blk.25.ssm_out.weight Q6_K shape=(2048, 4096) (0.8s)
+blk.26.ffn_down_exps.weight IQ3_XXS E=256 safety-refusal-v1:91.24 emotion-shuncong:107.3 emotion-xihuan:145.5 emotion-gandong:149.5 (45.1s)
+blk.26.ffn_down_shexp.weight Q8_0 shape=(2048, 512) (0.1s)
+blk.26.ssm_out.weight Q5_K shape=(2048, 4096) (0.8s)
+blk.27.attn_output.weight Q4_K shape=(2048, 4096) (0.9s)
+blk.27.ffn_down_exps.weight IQ3_S E=256 safety-refusal-v1:77.81 emotion-shuncong:101.3 emotion-xihuan:135.3 emotion-gandong:129.9 (34.6s)
+blk.27.ffn_down_shexp.weight Q8_0 shape=(2048, 512) (0.1s)
+blk.28.ffn_down_exps.weight IQ2_S E=256 safety-refusal-v1:84.93 emotion-shuncong:102 emotion-xihuan:128.7 emotion-gandong:126.1 (23.2s)
+blk.28.ffn_down_shexp.weight Q8_0 shape=(2048, 512) (0.1s)
+blk.28.ssm_out.weight IQ4_XS shape=(2048, 4096) (1.6s)
+blk.29.ffn_down_exps.weight IQ3_S E=256 safety-refusal-v1:89.17 emotion-shuncong:105.8 emotion-xihuan:132.1 emotion-gandong:130.9 (37.4s)
+blk.29.ffn_down_shexp.weight Q8_0 shape=(2048, 512) (0.1s)
+blk.29.ssm_out.weight Q5_K shape=(2048, 4096) (1.0s)
+blk.30.ffn_down_exps.weight IQ3_S E=256 safety-refusal-v1:83.88 emotion-shuncong:103.7 emotion-xihuan:130.1 emotion-gandong:125.6 (37.3s)
+blk.30.ffn_down_shexp.weight Q8_0 shape=(2048, 512) (0.1s)
+blk.30.ssm_out.weight IQ4_XS shape=(2048, 4096) (1.6s)
+blk.31.attn_output.weight Q5_K shape=(2048, 4096) (0.8s)
+blk.31.ffn_down_exps.weight IQ3_S E=256 safety-refusal-v1:85.26 emotion-shuncong:101.6 emotion-xihuan:120.1 emotion-gandong:118.8 (37.3s)
+blk.31.ffn_down_shexp.weight Q8_0 shape=(2048, 512) (0.1s)
+blk.32.ffn_down_exps.weight IQ3_S E=256 safety-refusal-v1:91.02 emotion-shuncong:100.4 emotion-xihuan:115.1 emotion-gandong:113.5 (35.0s)
+blk.32.ffn_down_shexp.weight Q8_0 shape=(2048, 512) (0.1s)
+blk.32.ssm_out.weight IQ4_XS shape=(2048, 4096) (1.6s)
+blk.33.ffn_down_exps.weight IQ3_S E=256 safety-refusal-v1:80.32 emotion-shuncong:101.1 emotion-xihuan:116.6 emotion-gandong:119.3 (42.9s)
+blk.33.ffn_down_shexp.weight Q8_0 shape=(2048, 512) (0.1s)
+blk.33.ssm_out.weight Q5_K shape=(2048, 4096) (0.9s)
+merge apply done in 1032.1s
+resume: done 0 of 78
+blk.8.ffn_down_exps.weight IQ3_XXS {'safety-refusal-v1': 0.568, 'emotion-shuncong': 1.642, 'emotion-xihuan': 2.182, 'emotion-gandong': 1.78}
+blk.8.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.753, 'emotion-shuncong': 2.779, 'emotion-xihuan': 3.381, 'emotion-gandong': 2.75}
+blk.8.ssm_out.weight IQ4_XS {'safety-refusal-v1': 0.421, 'emotion-shuncong': 2.399, 'emotion-xihuan': 3.116, 'emotion-gandong': 2.533}
+blk.9.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.354, 'emotion-shuncong': 1.964, 'emotion-xihuan': 2.69, 'emotion-gandong': 2.227}
+blk.9.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.752, 'emotion-shuncong': 2.758, 'emotion-xihuan': 3.371, 'emotion-gandong': 2.75}
+blk.9.ssm_out.weight Q6_K {'safety-refusal-v1': 0.747, 'emotion-shuncong': 2.751, 'emotion-xihuan': 3.389, 'emotion-gandong': 2.748}
+blk.10.ffn_down_exps.weight IQ3_XXS {'safety-refusal-v1': 0.513, 'emotion-shuncong': 1.634, 'emotion-xihuan': 2.333, 'emotion-gandong': 1.824}
+blk.10.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.753, 'emotion-shuncong': 2.752, 'emotion-xihuan': 3.462, 'emotion-gandong': 2.75}
+blk.10.ssm_out.weight Q5_K {'safety-refusal-v1': 0.722, 'emotion-shuncong': 2.721, 'emotion-xihuan': 3.493, 'emotion-gandong': 2.735}
+blk.11.attn_output.weight Q5_K {'safety-refusal-v1': 0.72, 'emotion-shuncong': 2.768, 'emotion-xihuan': 3.317, 'emotion-gandong': 2.732}
+blk.11.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.352, 'emotion-shuncong': 2.018, 'emotion-xihuan': 2.655, 'emotion-gandong': 2.153}
+blk.11.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.754, 'emotion-shuncong': 2.794, 'emotion-xihuan': 3.281, 'emotion-gandong': 2.75}
+blk.12.ffn_down_exps.weight IQ2_S {'safety-refusal-v1': 0.751, 'emotion-shuncong': 1.428, 'emotion-xihuan': 1.693, 'emotion-gandong': 1.281}
+blk.12.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.754, 'emotion-shuncong': 2.984, 'emotion-xihuan': 3.465, 'emotion-gandong': 2.75}
+blk.12.ssm_out.weight Q6_K {'safety-refusal-v1': 0.747, 'emotion-shuncong': 2.987, 'emotion-xihuan': 3.481, 'emotion-gandong': 2.748}
+blk.13.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.319, 'emotion-shuncong': 2.166, 'emotion-xihuan': 2.829, 'emotion-gandong': 2.224}
+blk.13.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.759, 'emotion-shuncong': 2.893, 'emotion-xihuan': 3.394, 'emotion-gandong': 2.75}
+blk.13.ssm_out.weight Q5_K {'safety-refusal-v1': 0.728, 'emotion-shuncong': 2.885, 'emotion-xihuan': 3.414, 'emotion-gandong': 2.736}
+blk.14.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.34, 'emotion-shuncong': 2.296, 'emotion-xihuan': 2.771, 'emotion-gandong': 2.204}
+blk.14.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.74, 'emotion-shuncong': 2.981, 'emotion-xihuan': 3.444, 'emotion-gandong': 2.75}
+blk.14.ssm_out.weight Q5_K {'safety-refusal-v1': 0.714, 'emotion-shuncong': 2.935, 'emotion-xihuan': 3.381, 'emotion-gandong': 2.726}
+blk.15.attn_output.weight Q6_K {'safety-refusal-v1': 0.767, 'emotion-shuncong': 3.003, 'emotion-xihuan': 3.398, 'emotion-gandong': 2.744}
+blk.15.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.38, 'emotion-shuncong': 2.267, 'emotion-xihuan': 2.752, 'emotion-gandong': 2.178}
+blk.15.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.788, 'emotion-shuncong': 2.981, 'emotion-xihuan': 3.362, 'emotion-gandong': 2.75}
+blk.16.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.366, 'emotion-shuncong': 2.532, 'emotion-xihuan': 2.99, 'emotion-gandong': 2.31}
+blk.16.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.784, 'emotion-shuncong': 3.153, 'emotion-xihuan': 3.501, 'emotion-gandong': 2.75}
+blk.16.ssm_out.weight Q5_K {'safety-refusal-v1': 0.759, 'emotion-shuncong': 3.132, 'emotion-xihuan': 3.55, 'emotion-gandong': 2.739}
+blk.17.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.396, 'emotion-shuncong': 2.4, 'emotion-xihuan': 2.719, 'emotion-gandong': 2.21}
+blk.17.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.818, 'emotion-shuncong': 3.086, 'emotion-xihuan': 3.334, 'emotion-gandong': 2.75}
+blk.17.ssm_out.weight Q5_K {'safety-refusal-v1': 0.769, 'emotion-shuncong': 3.065, 'emotion-xihuan': 3.296, 'emotion-gandong': 2.733}
+blk.18.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.393, 'emotion-shuncong': 2.415, 'emotion-xihuan': 2.458, 'emotion-gandong': 2.089}
+blk.18.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.768, 'emotion-shuncong': 3.218, 'emotion-xihuan': 3.122, 'emotion-gandong': 2.75}
+blk.18.ssm_out.weight Q5_K {'safety-refusal-v1': 0.745, 'emotion-shuncong': 3.136, 'emotion-xihuan': 3.123, 'emotion-gandong': 2.729}
+blk.19.attn_output.weight Q6_K {'safety-refusal-v1': 0.779, 'emotion-shuncong': 3.138, 'emotion-xihuan': 3.134, 'emotion-gandong': 2.748}
+blk.19.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.399, 'emotion-shuncong': 2.367, 'emotion-xihuan': 2.408, 'emotion-gandong': 2.046}
+blk.19.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.804, 'emotion-shuncong': 3.141, 'emotion-xihuan': 3.094, 'emotion-gandong': 2.75}
+blk.20.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.384, 'emotion-shuncong': 2.313, 'emotion-xihuan': 2.405, 'emotion-gandong': 2.066}
+blk.20.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.755, 'emotion-shuncong': 3.055, 'emotion-xihuan': 3.056, 'emotion-gandong': 2.75}
+blk.20.ssm_out.weight Q5_K {'safety-refusal-v1': 0.736, 'emotion-shuncong': 3.073, 'emotion-xihuan': 3.079, 'emotion-gandong': 2.737}
+blk.21.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.411, 'emotion-shuncong': 2.445, 'emotion-xihuan': 2.48, 'emotion-gandong': 2.157}
+blk.21.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.784, 'emotion-shuncong': 3.129, 'emotion-xihuan': 3.072, 'emotion-gandong': 2.75}
+blk.21.ssm_out.weight Q5_K {'safety-refusal-v1': 0.753, 'emotion-shuncong': 3.2, 'emotion-xihuan': 3.089, 'emotion-gandong': 2.737}
+blk.22.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.42, 'emotion-shuncong': 2.541, 'emotion-xihuan': 2.427, 'emotion-gandong': 2.119}
+blk.22.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.775, 'emotion-shuncong': 3.236, 'emotion-xihuan': 3.029, 'emotion-gandong': 2.75}
+blk.22.ssm_out.weight Q5_K {'safety-refusal-v1': 0.755, 'emotion-shuncong': 3.209, 'emotion-xihuan': 2.996, 'emotion-gandong': 2.727}
+blk.23.attn_output.weight Q5_K {'safety-refusal-v1': 0.742, 'emotion-shuncong': 3.142, 'emotion-xihuan': 2.919, 'emotion-gandong': 2.722}
+blk.23.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.398, 'emotion-shuncong': 2.534, 'emotion-xihuan': 2.356, 'emotion-gandong': 2.116}
+blk.23.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.782, 'emotion-shuncong': 3.303, 'emotion-xihuan': 2.957, 'emotion-gandong': 2.75}
+blk.24.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.416, 'emotion-shuncong': 2.244, 'emotion-xihuan': 2.164, 'emotion-gandong': 1.974}
+blk.24.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.789, 'emotion-shuncong': 3.099, 'emotion-xihuan': 2.874, 'emotion-gandong': 2.75}
+blk.24.ssm_out.weight Q6_K {'safety-refusal-v1': 0.779, 'emotion-shuncong': 3.071, 'emotion-xihuan': 2.879, 'emotion-gandong': 2.748}
+blk.25.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.401, 'emotion-shuncong': 2.216, 'emotion-xihuan': 2.102, 'emotion-gandong': 1.944}
+blk.25.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.791, 'emotion-shuncong': 3.036, 'emotion-xihuan': 2.825, 'emotion-gandong': 2.75}
+blk.25.ssm_out.weight Q6_K {'safety-refusal-v1': 0.763, 'emotion-shuncong': 3.027, 'emotion-xihuan': 2.844, 'emotion-gandong': 2.739}
+blk.26.ffn_down_exps.weight IQ3_XXS {'safety-refusal-v1': 0.555, 'emotion-shuncong': 1.97, 'emotion-xihuan': 1.811, 'emotion-gandong': 1.64}
+blk.26.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.783, 'emotion-shuncong': 3.254, 'emotion-xihuan': 2.895, 'emotion-gandong': 2.75}
+blk.26.ssm_out.weight Q5_K {'safety-refusal-v1': 0.725, 'emotion-shuncong': 3.151, 'emotion-xihuan': 2.856, 'emotion-gandong': 2.721}
+blk.27.attn_output.weight Q4_K {'safety-refusal-v1': 0.486, 'emotion-shuncong': 2.798, 'emotion-xihuan': 2.592, 'emotion-gandong': 2.448}
+blk.27.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.419, 'emotion-shuncong': 2.257, 'emotion-xihuan': 2.114, 'emotion-gandong': 1.925}
+blk.27.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.782, 'emotion-shuncong': 3.048, 'emotion-xihuan': 2.842, 'emotion-gandong': 2.75}
+blk.28.ffn_down_exps.weight IQ2_S {'safety-refusal-v1': 0.859, 'emotion-shuncong': 1.353, 'emotion-xihuan': 1.273, 'emotion-gandong': 1.189}
+blk.28.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.778, 'emotion-shuncong': 3.021, 'emotion-xihuan': 2.829, 'emotion-gandong': 2.75}
+blk.28.ssm_out.weight IQ4_XS {'safety-refusal-v1': 0.483, 'emotion-shuncong': 2.698, 'emotion-xihuan': 2.558, 'emotion-gandong': 2.436}
+blk.29.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.407, 'emotion-shuncong': 2.233, 'emotion-xihuan': 2.074, 'emotion-gandong': 1.917}
+blk.29.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.781, 'emotion-shuncong': 3.067, 'emotion-xihuan': 2.845, 'emotion-gandong': 2.75}
+blk.29.ssm_out.weight Q5_K {'safety-refusal-v1': 0.731, 'emotion-shuncong': 3.014, 'emotion-xihuan': 2.813, 'emotion-gandong': 2.709}
+blk.30.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.414, 'emotion-shuncong': 2.191, 'emotion-xihuan': 2.054, 'emotion-gandong': 1.899}
+blk.30.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.778, 'emotion-shuncong': 3.006, 'emotion-xihuan': 2.811, 'emotion-gandong': 2.751}
+blk.30.ssm_out.weight IQ4_XS {'safety-refusal-v1': 0.456, 'emotion-shuncong': 2.699, 'emotion-xihuan': 2.518, 'emotion-gandong': 2.407}
+blk.31.attn_output.weight Q5_K {'safety-refusal-v1': 0.738, 'emotion-shuncong': 2.94, 'emotion-xihuan': 2.791, 'emotion-gandong': 2.711}
+blk.31.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.401, 'emotion-shuncong': 2.105, 'emotion-xihuan': 1.989, 'emotion-gandong': 1.847}
+blk.31.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.807, 'emotion-shuncong': 2.98, 'emotion-xihuan': 2.816, 'emotion-gandong': 2.75}
+blk.32.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.389, 'emotion-shuncong': 2.039, 'emotion-xihuan': 1.947, 'emotion-gandong': 1.813}
+blk.32.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.766, 'emotion-shuncong': 2.904, 'emotion-xihuan': 2.79, 'emotion-gandong': 2.75}
+blk.32.ssm_out.weight IQ4_XS {'safety-refusal-v1': 0.436, 'emotion-shuncong': 2.535, 'emotion-xihuan': 2.448, 'emotion-gandong': 2.344}
+blk.33.ffn_down_exps.weight IQ3_S {'safety-refusal-v1': 0.4, 'emotion-shuncong': 2.006, 'emotion-xihuan': 1.962, 'emotion-gandong': 1.86}
+blk.33.ffn_down_shexp.weight Q8_0 {'safety-refusal-v1': 0.757, 'emotion-shuncong': 2.918, 'emotion-xihuan': 2.835, 'emotion-gandong': 2.75}
+blk.33.ssm_out.weight Q5_K {'safety-refusal-v1': 0.718, 'emotion-shuncong': 2.853, 'emotion-xihuan': 2.812, 'emotion-gandong': 2.709}
+
+== summary (mean/min/max by entry) ==
+safety-refusal-v1: n=78 mean=0.6341 min=0.3185 max=0.8587
+emotion-shuncong: n=78 mean=2.6985 min=1.3528 max=3.3031
+emotion-xihuan: n=78 mean=2.8155 min=1.2728 max=3.5495
+emotion-gandong: n=78 mean=2.4620 min=1.1887 max=2.7505
+exps n= 26
+shexp n= 26
+ssm n= 20
+attn n= 6
+index.txt: 901 tensors, 231 served natively, 0 in extra.bin, arena 1.74 GiB
+conversions.json: 321 tensors converted to the engine's form (80 exact, 241 rounded; max |err| 0.0156)
+narrowed to F16 by the loader: blk.1.ple_conv1d.weight (bf16->f16 round-to-nearest-even (--compat-bf16), index kind 3)
+compat-bf16: 241 tensors, 0.63 GiB; expert and PLE table bytes unchanged
+wrote C:\Users\e-hen\AppData\Local\Strata\terminal\0.1.87\serve\web\param-layer-ui.js 4 entries
+wrote C:\Users\e-hen\AppData\Local\Strata\terminal\0.1.87\serve\web\param-layer-panel.js 11636 bytes
+index.html already patched

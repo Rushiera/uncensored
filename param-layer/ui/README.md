@@ -1,6 +1,6 @@
 ﻿# param-layer UI — Strata About 页「情绪方向 · 参数层」面板（2026-12-25）
 
-> 状态：**界面已装**（只读展示 + 浏览器草稿）；**应用链未接线**。
+> 状态：**界面已装 + 应用链已接线**（2026-12-25 · todo #17 走通：面板点「应用」→ 全链 → /health loaded；失败快照回滚）。
 > 入口：http://127.0.0.1:18080/#about → About 页底部「情绪方向 · 参数层」卡片。
 > 目标：Strata terminal 0.1.87 `C:\Users\e-hen\AppData\Local\Strata\terminal\0.1.87\serve\web\`（`terminal\current` junction）——**补丁**，Strata 换版本会丢，重放跑安装脚本。
 
@@ -38,9 +38,10 @@ http-get http://127.0.0.1:18080/web/param-layer-panel.js     # 200
 2. 删 `serve/web/param-layer-ui.js` 与 `serve/web/param-layer-panel.js`
 3. 浏览器 Ctrl+F5
 
-## 未做（下一轮 → todo #17）
+## 应用链（2026-12-25 · todo #17 已接）
 
-- **apply 链**：面板「应用」→ `server.py` 加 `POST /param-layer/apply` → 写 registry / STATE → `requant_writers.py restore` → `requant_merge.py apply` → verify → iq_pack → `strata launch --stop --preset` → 重启 18080（每次 ~40 min，**非即时**）
-  - 面板值 → 条目：`v>0` → s=+1 α=v·1.75；`v<0` → s=−1 α=|v|·1.75；`v=0` → 不施加该条（= 不改）
-- 接上后：解除按钮 disabled + 进度 / 失败回滚显示
-- Strata 换版本（0.1.87 → 新）→ 重放安装脚本
+- **端点**（`strata_paramlayer_apply_patch.py` 写 `serve/server.py`，幂等；备份 `CatTemp/strata-paramlayer-backup/server.py.before-paramlayer-apply`）：`GET /param-layer/status` · `POST /param-layer/apply`（`_own_page` 校验；已有 apply 在跑 → 409）
+- **worker**：`param-layer/tools/apply_worker.py`（server 自带 `popen()` 拉起）→ 面板值 → `registry.pending.json`（`v>0` → s=+1 α=v·1.75；`v=0` → status `off` 不施加）→ 快照 78 writer 字节 `llama-chain/requant-prevstate/` → restore → `requant_merge.py --registry` → verify → iq_pack → `POST /unload` + `POST /load` → 3 探针 → 落 registry/STATE → 重生成 `param-layer-ui.js`
+- **失败回滚**：快照字节写回 + manifest/verify/log 复原 + iq_pack + reload + 探针（实测 `--fail-after restore` → 93 s → trunk sha 不变）
+- **实测**：面板 顺 1.00→0.50 → realized 2.699→1.847 · 改回 2.699（trunk sha 回 `978753B0…`）
+- Strata 换版本（0.1.87 → 新）→ 重放两份安装脚本（`strata_paramlayer_patch.py` + `strata_paramlayer_apply_patch.py`）

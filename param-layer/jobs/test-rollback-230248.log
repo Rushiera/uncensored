@@ -1,0 +1,26 @@
+23:02:48 running prepare
+23:02:48 running prepare {"entries": ["safety-refusal-v1", "emotion-shuncong", "emotion-xihuan", "emotion-gandong"]}
+23:02:48 target entries: ['safety-refusal-v1', 'emotion-shuncong', 'emotion-xihuan', 'emotion-gandong']
+23:02:48 running snapshot
+23:02:55 running restore
+23:02:55 $ C:\Users\e-hen\AppData\Local\Strata\terminal\current\python\python.exe D:\Mau\WorkSpace\uncensored\llama-chain\requant_writers.py restore --backup D:\Mau\WorkSpace\uncensored\llama-chain\requant-backup
+23:03:06   rc=0 in 11.0s
+23:03:06 ERROR: RuntimeError('test: injected failure after restore')
+23:03:06 Traceback (most recent call last):
+  File "D:\Mau\WorkSpace\uncensored\param-layer\tools\apply_worker.py", line 333, in main
+    raise RuntimeError("test: injected failure after restore")
+RuntimeError: test: injected failure after restore
+
+23:03:06 running restore {"error": "RuntimeError: test: injected failure after restore"}
+23:03:06 rolling_back rollback
+23:03:14 rollback: trunk bytes + manifest/verify/log restored from requant-prevstate
+23:03:14 rolling_back rollback_pack
+23:03:14 $ C:\Users\e-hen\AppData\Local\Strata\terminal\current\python\python.exe C:\Users\e-hen\AppData\Local\Strata\terminal\current\tools\iq_pack.py --gguf D:\Mau\WorkSpace\uncensored\Strata-data\models\qwen4-35b-a3b\trunk40-GSQ-RCO-IQ3_XXS-abliterated.gguf --out D:\Mau\WorkSpace\uncensored\Strata-data\packs\qwen4-35b-a3b-gsq-rco-iq3_xxs-abliterated --compat-bf16
+23:03:49   rc=0 in 34.3s
+23:03:49 rolling_back rollback_reload
+23:04:11   load: 200 {"status": "loaded"}
+23:04:11 rolling_back rollback_probe
+23:04:17   probe 1: HTTP 200
+23:04:20   probe 2: HTTP 200
+23:04:21   probe 3: HTTP 200
+23:04:21 failed rolled_back {"rollback": {"needed": true, "ok": true, "probes": [{"n": 1, "status": 200}, {"n": 2, "status": 200}, {"n": 3, "status": 200}]}}
