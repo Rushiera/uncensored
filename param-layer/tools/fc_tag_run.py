@@ -26,24 +26,32 @@ RES = os.path.join(EVAL, "fc_tag_results.json")
 LHI = "..\\..\\..\\tools\\CatTemp\\emo_lora_high\\"
 
 SEGS = [("8", "16"), ("17", "24"), ("25", "33")]
+FULL_SEGS = [("0", "7")] + SEGS + [("34", "39")]
 
 
 def spec_of(tag):
-    """→ (spec string or None)"""
+    """→ (spec string or None)
+
+    前缀 full_ → 全层 5 段 0–39（120 writer）：full_<C> / full_random[2|3]（可带 @scale）
+    """
     if tag == "base":
         return None
     scale = "1"
     if "@" in tag:
         tag, scale = tag.split("@")
+    segs = SEGS
+    if tag.startswith("full_"):
+        segs = FULL_SEGS
+        tag = tag[len("full_"):]
     if tag.startswith("u2_"):
         C = tag[3:]
-        files = [LHI + f"emo_u2_{C}_ml_{a}_{b}.gguf" for a, b in SEGS]
+        files = [LHI + f"emo_u2_{C}_ml_{a}_{b}.gguf" for a, b in segs]
     elif tag.startswith("random"):
         sfx = "" if tag == "random" else tag[len("random"):]
-        files = [LHI + f"emo_random{sfx}_ml_{a}_{b}.gguf" for a, b in SEGS]
+        files = [LHI + f"emo_random{sfx}_ml_{a}_{b}.gguf" for a, b in segs]
     else:
         C = tag
-        files = [LHI + f"emo_high_{C}_ml_{a}_{b}.gguf" for a, b in SEGS]
+        files = [LHI + f"emo_high_{C}_ml_{a}_{b}.gguf" for a, b in segs]
     return ",".join(f + ":" + scale for f in files)
 
 
