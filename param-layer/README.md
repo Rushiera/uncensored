@@ -33,6 +33,7 @@ W' = W + Σ_k s_k·α_k·v_k(v_kᵀW)        # s=−1 压制；s=+1 放大
 | `tools/emo_collect.py` | 采集：llama.cpp ctypes cb_eval → `hc_init` / `l_last-<i>` → last-token 4-stream mean → [41,2048] |
 | `tools/emo_analyze.py` | 统计：Cohen's d（train/heldout）· 配对差 SVD 能量 · 概念间/拒答方向余弦 |
 | `tools/mk_fc_l1.py` · `fc_l1_run.py` | L1 8 选项 forced-choice（观测面 v2 面 4）文件生成 + 跑测 |
+| `tools/mk_fc_src.py` · `fc_src_run.py` | 按来源概念分表的 forced-choice（观测面 v2 面 1）文件生成 + 跑测 |
 
 ## 采集底座
 
@@ -49,6 +50,7 @@ W' = W + Σ_k s_k·α_k·v_k(v_kᵀW)        # s=−1 压制；s=+1 放大
 - forced-choice v1（L3 4 选项）：顺从 ml −0.37 自优先；喜欢/感动 无
 - **三层体系**：L1 8 / L2 60 / L3 4 → `emotion-taxonomy.md`
 - **观测面 v2 面 4（L1 8 选项）**：`rejected` — compose 预测不出现（顺→怒 最大；喜→惧 最大；感→全抬）→ `ccbp:L3/uncensored/F-推理现场/2026-12-25_emotion-taxonomy-l1fc/`
+- **观测面 v2 面 1（来源分表）**：`conditional` — raw 对角 3/3 行最负（−0.55/−0.87/−0.26）· 扣 random 后 2/3（喜 −0.20 · 感 −0.33 · 顺 +0.09 无）→ `…/2026-12-25_fc-source-split/`
 - **registry/STATE**：建（3 candidate：顺 idx12 / 喜 idx13 / 感 idx15 · k 未定）· `merge-plan.md` 方案（未执行）
 - 未定：哪套方向进应用面 · k 维 · 剂量 · 分表
 - 详细判定 → `ccbp:L3/uncensored/F-推理现场/2026-12-25_emotion-direction-pilot/record.md` §一–§十二
