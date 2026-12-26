@@ -8,7 +8,7 @@ set "PRESET=qwen4-abliterated"
 if /i "%~1"=="stop" goto stop
 if /i "%~1"=="status" goto status
 
-call "%STRATA%" launch --preset "%PRESET%" --restart --yes --no-tui
+call "%STRATA%" launch --preset "%PRESET%" --restart --yes --no-tui --set vram-reserve-mib=300
 goto done
 
 :stop
