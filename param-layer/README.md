@@ -35,7 +35,7 @@ W' = W0 + Σ_k s_k·α_k·v_k(v_kᵀW0)        # s=−1 压制；s=+1 放大 · 
 | `tools/emo_subspace.py` | 子空间 u1/u2/u3（SVD）+ 留出 d → `emo_subspace_ablh.npz` + dirs npz |
 | `tools/mk_fc_l1.py` · `fc_l1_run.py` | L1 8 选项（单字）forced-choice（面 4 首轮） |
 | `tools/mk_fc_l1b.py` · `fc_l1b_run.py` | L1 8 选项（多字）forced-choice（面 4 重做 · todo #12） |
-| `tools/mk_fc_src.py` · `fc_src_run.py` | 来源概念分表 forced-choice（面 1）· random2/3 扩展 |
+| `tools/mk_fc_src.py` · `fc_src_run.py` | 来源概念分表 forced-choice（面 1）· random2/3 扩展 · `@scale` 支持（同号 scale −1） |
 | `tools/fc_tag_run.py` | 通用 forced-choice 跑测：`<dir>@<scale>` 剂量 / `u2_<C>` / `randomN` / `full_<C>` `full_randomN`（0–39 全层 5 段） |
 | `tools/mk_random_dirs.py` | random2 / random3 方向（n=3 分布） |
 | `ui/param-layer-panel.js` · `ui/strata_paramlayer_patch.py` | Strata About 页「情绪方向 · 参数层」面板（2026-12-25 界面先行：4 条各一个参数值 · 0 = 不改 · 范围 −1.00~1.00 可超 · 本地草稿）· 安装脚本（写 serve/web 三件）· 详情 `ui/README.md` |
@@ -47,8 +47,9 @@ W' = W0 + Σ_k s_k·α_k·v_k(v_kᵀW0)        # s=−1 压制；s=+1 放大 · 
 | SC117 abliterated（无自产方向） | `Workspace:uncensored/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-abliterated-00001-of-00002.gguf` + PLE 硬链接 `…-abliterated-00002-of-00002.gguf`（→ `UD-Q6_K_XL-00002-of-00002.gguf`，同卷 0 字节） | 采集用 |
 | stock UD-IQ2_XXS（无方向） | `WorkSpace:tools/CatTemp/qwen4-stock/`（2 片 · 22 GB） | **放 CatTemp，被清就提醒用户** |
 
-## 状态（2026-12-25 末）
+## 状态（2026-12-25 末 · 2026-12-26 补）
 
+- **符号口径（2026-12-26 落定）**：merged trunk / 面板正数 = **+sign**（+1.75·v(vᵀW0) · registry sign=+1）；`emo_high_*_ml` LoRA 文件 = **−sign**（−1.75·v(vᵀW0) · make_lora_plain `b=−αv`）→ 历史全部 LoRA 证据（PPL 矩阵 / fc4 / fcs / 剂量 / u2 / random）测的是 −sign，不搬用为 +sign 预期 · 同号复核（scale −1）自优先不成立（F `2026-12-26_sign-recheck`）
 - 口径：**reasoning_effort=high**；off 作废 · 两底座同向（cos 0.69–0.77 → best 0.82–0.89）
 - abliterated/high（264 条）：train d 4.29 / 4.23 / 4.38 · 留出(12) 1.13 / 2.27 / 1.15 · top1 能量 0.156 / 0.208 / 0.186
 - 读出：多层 PPL 矩阵 `conditional`（顺特异 · 喜/感 互打）· forced-choice v1 顺 −0.37 自优先

@@ -3,6 +3,7 @@
 
 用法: python fc_src_run.py <cond> [src:opt ...]（缺省 = 3 源 × 4 选项 全跑）
   cond = base | 顺从 | 喜欢 | 感动 | random   （后四者 = 多层 LoRA 3 段）
+  cond 可带 @<scale>（例 顺从@-1 = 取反 → 同号 +sign LoRA）
 输出: 每行 fcs|<cond>|<源>|<选项>|<PPL>；累加写 emo_eval/fcs_results.json
 读面: llama-perplexity -c 64 -b 64
 """
@@ -29,12 +30,15 @@ ALL = [f"{s}:{o}" for s in SRCS for o in OPTS]
 def spec_of(cond):
     if cond == "base":
         return None
+    scale = "1"
+    if "@" in cond:
+        cond, scale = cond.split("@")
     if cond.startswith("random"):
         sfx = "" if cond == "random" else cond[len("random"):]
         ml = [LHI + f"emo_random{sfx}_ml_{a}_{b}.gguf" for a, b in [("8", "16"), ("17", "24"), ("25", "33")]]
     else:
         ml = [LHI + f"emo_high_{cond}_ml_{a}_{b}.gguf" for a, b in [("8", "16"), ("17", "24"), ("25", "33")]]
-    return ",".join(x + ":1" for x in ml)
+    return ",".join(x + ":" + scale for x in ml)
 
 
 def run(fn, spec):
